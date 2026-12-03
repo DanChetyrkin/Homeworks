@@ -48,6 +48,7 @@
 #define A3_ARR       999U
 #define A3_CCR2      600U      /* from Task A2 (channel 2 is disabled) */
 #define DUTY_STEPS   5U
+#define DEBOUNCE_LOOPS 500000U /* about 20 ms of busy wait at 170 MHz */
 /* USER CODE END PD */
 
 /* Private macro -------------------------------------------------------------*/
@@ -153,12 +154,19 @@ int main(void)
     /* USER CODE BEGIN 3 */
     /* Stage 2: read PC13. Act only at a rising edge (0 then 1). */
     button = (GPIOC->IDR >> 13U) & 1U;
-    if ((button == 1U) && (prev_button == 0U))
+    if (button != prev_button)
     {
-      duty_index = (duty_index + 1U) % DUTY_STEPS;    /* after 100 % -> 10 % */
-      TIM2->CCR1 = duty_ccr[duty_index];              /* used at next update */
+      if (button == 1U)                               /* rising edge: a press */
+      {
+        duty_index = (duty_index + 1U) % DUTY_STEPS;  /* after 100 % -> 10 % */
+        TIM2->CCR1 = duty_ccr[duty_index];            /* used at next update */
+      }
+      prev_button = button;
+
+      /* Debounce: the contacts bounce for a few ms at the press and at the
+       * release. Wait until they settle, so one press gives one step. */
+      for (volatile uint32_t w = 0U; w < DEBOUNCE_LOOPS; w++) { }
     }
-    prev_button = button;
   }
   /* USER CODE END 3 */
 }

@@ -1,4 +1,4 @@
-/* USER CODE BEGIN Header */
+﻿/* USER CODE BEGIN Header */
 /**
   ******************************************************************************
   * @file           : main.c
@@ -32,20 +32,23 @@
 /* Private define ------------------------------------------------------------*/
 /* USER CODE BEGIN PD */
 
-/* Task A1: blink LD2 (PA5) with TIM2, by polling the update flag UIF.
- * f_update = 170 MHz / ((PSC + 1) * (ARR + 1)).
- * One blink = 2 update events (on + off), so f_update = 2 * f_blink.
- *   Stage 1, 1 Hz blink: f_update = 2 Hz -> PSC + 1 = 170e6 / (2 * 10000) = 8500
- *   Stage 2, 4 Hz blink: f_update = 8 Hz -> PSC + 1 = 170e6 / (8 * 10000) = 2125
+/* Task A3: PWM on PA5 (TIM2 CH1, PWM mode 1). Button B1 (PC13) selects
+ * the duty cycle. D = CCR / (ARR + 1), ARR = 999.
+ *   Stage 1/2: counter clock 1 MHz (PSC = 169) -> PWM frequency 1 kHz.
+ *   Stage 3:   PWM 5 Hz: PSC + 1 = 170e6 / (5 * 1000) = 34000 -> PSC = 33999.
+ * CCR for 10/25/50/75/100 % = 100/250/500/750/1000 (1000 > ARR: always high).
  */
-#define A1_STAGE     1U        /* 1: slow blink (1 Hz), 2: fast blink (4 Hz) */
+#define A3_SLOW_PWM  1U        /* 0: stage 1/2 (1 kHz), 1: stage 3 (5 Hz) */
 
-#define A1_ARR       9999U
-#if (A1_STAGE == 1U)
-#define A1_PSC       8499U     /* 1 Hz blink */
+#if (A3_SLOW_PWM == 0U)
+#define A3_PSC       169U      /* 1 MHz counter clock -> 1 kHz PWM */
 #else
-#define A1_PSC       2124U     /* 4 Hz blink */
+#define A3_PSC       33999U    /* 5 kHz counter clock -> 5 Hz PWM  */
 #endif
+#define A3_ARR       999U
+#define A3_CCR2      600U      /* from Task A2 (channel 2 is disabled) */
+#define DUTY_STEPS   5U
+#define DEBOUNCE_LOOPS 500000U /* about 20 ms of busy wait at 170 MHz */
 /* USER CODE END PD */
 
 /* Private macro -------------------------------------------------------------*/
@@ -57,6 +60,8 @@
 
 /* USER CODE BEGIN PV */
 
+/* CCR1 values for 10 %, 25 %, 50 %, 75 %, 100 % */
+static const uint32_t duty_ccr[DUTY_STEPS] = { 100U, 250U, 500U, 750U, 1000U };
 /* USER CODE END PV */
 
 /* Private function prototypes -----------------------------------------------*/
@@ -79,7 +84,9 @@ int main(void)
 {
 
   /* USER CODE BEGIN 1 */
-
+  uint32_t duty_index = 1U;      /* start at 25 % (index 1 of the list) */
+  uint32_t prev_button = 0U;     /* previous value of PC13, start value 0 */
+  uint32_t button;
   /* USER CODE END 1 */
 
   /* MCU Configuration--------------------------------------------------------*/
@@ -101,22 +108,40 @@ int main(void)
   /* Initialize all configured peripherals */
   MX_GPIO_Init();
   /* USER CODE BEGIN 2 */
-  /* (a) Clock of TIM2 (bit 0 of RCC_APB1ENR1) and of port A (bit 0 of RCC_AHB2ENR) */
+  /* Clocks of TIM2, port A and port C */
   RCC->APB1ENR1 |= RCC_APB1ENR1_TIM2EN;
-  RCC->AHB2ENR  |= RCC_AHB2ENR_GPIOAEN;
-  (void)RCC->APB1ENR1;                       /* short wait after enabling the clock */
+  RCC->AHB2ENR  |= (RCC_AHB2ENR_GPIOAEN | RCC_AHB2ENR_GPIOCEN);
+  (void)RCC->APB1ENR1;
 
-  /* (b) PA5 = general-purpose output: bits 11:10 of MODER = 01 */
-  GPIOA->MODER &= ~(3U << (5U * 2U));
-  GPIOA->MODER |=  (1U << (5U * 2U));
+  /* The counter */
+  TIM2->PSC = A3_PSC;
+  TIM2->ARR = A3_ARR;
 
-  /* (c) Time base */
-  TIM2->ARR = A1_ARR;
-  TIM2->PSC = A1_PSC;
+  /* PA5 and PA1 = alternate function AF1 (TIM2), as in Task A2 */
+  GPIOA->MODER &= ~((3U << (5U * 2U)) | (3U << (1U * 2U)));
+  GPIOA->MODER |=  ((2U << (5U * 2U)) | (2U << (1U * 2U)));
+  GPIOA->AFR[0] &= ~((0xFU << (5U * 4U)) | (0xFU << (1U * 4U)));
+  GPIOA->AFR[0] |=  ((1U   << (5U * 4U)) | (1U   << (1U * 4U)));
 
-  /* (d) Load PSC with an update event, clear UIF (UG sets it), start counter */
+  /* PC13 (button B1) = input: MODER bits 27:26 = 00 */
+  GPIOC->MODER &= ~(3U << (13U * 2U));
+
+  /* Channels: CH1 = PWM mode 1 (OC1M = 110) with preload (OC1PE = 1),
+   * CH2 = toggle as in Task A2 (its output is disabled below). */
+  TIM2->CCMR1 &= ~(TIM_CCMR1_CC1S | TIM_CCMR1_OC1M | TIM_CCMR1_OC1PE |
+                   TIM_CCMR1_CC2S | TIM_CCMR1_OC2M | TIM_CCMR1_OC2PE);
+  TIM2->CCMR1 |=  ((6U << TIM_CCMR1_OC1M_Pos) |      /* OC1M = 110: PWM mode 1 */
+                   TIM_CCMR1_OC1PE |                 /* buffer of CCR1 */
+                   (3U << TIM_CCMR1_OC2M_Pos));      /* OC2M = 011: toggle */
+
+  /* Stage 1: 25 % duty cycle */
+  TIM2->CCR1 = duty_ccr[duty_index];
+  TIM2->CCR2 = A3_CCR2;
+
+  /* Update event, enable CH1 only (CC2E cleared: PA1 not driven), start */
   TIM2->EGR = TIM_EGR_UG;
-  TIM2->SR &= ~TIM_SR_UIF;
+  TIM2->CCER |=  TIM_CCER_CC1E;
+  TIM2->CCER &= ~TIM_CCER_CC2E;
   TIM2->CR1 |= TIM_CR1_CEN;
   /* USER CODE END 2 */
 
@@ -127,11 +152,20 @@ int main(void)
     /* USER CODE END WHILE */
 
     /* USER CODE BEGIN 3 */
-    /* (e) Poll UIF. At each update event: clear UIF and toggle PA5 (LD2) */
-    if ((TIM2->SR & TIM_SR_UIF) != 0U)
+    /* Stage 2: read PC13. Act only at a rising edge (0 then 1). */
+    button = (GPIOC->IDR >> 13U) & 1U;
+    if (button != prev_button)
     {
-      TIM2->SR &= ~TIM_SR_UIF;
-      GPIOA->ODR ^= (1U << 5U);
+      if (button == 1U)                               /* rising edge: a press */
+      {
+        duty_index = (duty_index + 1U) % DUTY_STEPS;  /* after 100 % -> 10 % */
+        TIM2->CCR1 = duty_ccr[duty_index];            /* used at next update */
+      }
+      prev_button = button;
+
+      /* Debounce: the contacts bounce for a few ms at the press and at the
+       * release. Wait until they settle, so one press gives one step. */
+      for (volatile uint32_t w = 0U; w < DEBOUNCE_LOOPS; w++) { }
     }
   }
   /* USER CODE END 3 */
