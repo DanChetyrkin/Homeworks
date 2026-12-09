@@ -1,0 +1,46 @@
+AI usage - Formal Verification and Synthesis, Assignment 4
+Students: Ron Ladin, Dan Chetirkin
+
+Tool: Claude and ChatGPT
+
+
+Question:
+Prompt: "Translate to hebrew and explain the questions in Hebrew"
+What we used it for: to understand what each question asks
+before solving it.
+
+Question 1:
+- What is the difference between forward reachability
+  (S_k+1 = S_k U (S_k * rho)) and backward reachability
+  (Z_k+1 = Z_k U (rho * Z_k))?
+- Why does the fixpoint computation always stop?
+- Why can the backward computation contain states that are not
+  reachable from the initial state?
+- If the initial state is in rho* * Bad, how do we get a path
+  from the initial state to Bad?
+
+Question 2:
+- What is the difference between the rules binv and inv?
+- Why can p be true in every reachable state but still fail
+  the condition p & rho -> p'?
+- What does it mean that an assertion is inductive?
+- Why is rule inv sound, and why does that mean no invariant
+  exists if the system is unsafe?
+
+Question 3:
+- How do you define parameters in nuXmv with DEFINE?
+- What is the difference between E [p U q] and A [p U q] in CTL?
+- Why do we check the negation of a specification to get a
+  witness path as a counterexample?
+- How do you model a free input variable in nuXmv (a variable
+  without next(...))?
+
+Question 4:
+- What does nuXmv check when a model has no init(...)?
+- Why is G (phi -> X phi) the same as the condition
+  phi & rho -> phi'?
+- Why can a counterexample start in an unreachable state, and
+  why doesn't that contradict G p?
+- Why can't values like G, Y, X be used as enum values in nuXmv?
+
+What we used it for: to understand the concepts before writing.
