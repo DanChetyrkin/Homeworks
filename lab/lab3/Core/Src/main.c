@@ -1,4 +1,4 @@
-﻿/* USER CODE BEGIN Header */
+/* USER CODE BEGIN Header */
 /**
   ******************************************************************************
   * @file           : main.c
@@ -38,7 +38,7 @@
  *   Stage 3:   PWM 5 Hz: PSC + 1 = 170e6 / (5 * 1000) = 34000 -> PSC = 33999.
  * CCR for 10/25/50/75/100 % = 100/250/500/750/1000 (1000 > ARR: always high).
  */
-#define A3_SLOW_PWM  1U        /* 0: stage 1/2 (1 kHz), 1: stage 3 (5 Hz) */
+#define A3_SLOW_PWM  0U        /* 0: stage 1/2 (1 kHz), 1: stage 3 (5 Hz) */
 
 #if (A3_SLOW_PWM == 0U)
 #define A3_PSC       169U      /* 1 MHz counter clock -> 1 kHz PWM */

@@ -32,11 +32,8 @@
 
 /* Private define ------------------------------------------------------------*/
 /* USER CODE BEGIN PD */
-#define USE_MUTEX         0U    /* 0: no lock, 1: the mutex             */
-#define MAIN_ADDS         5000U /* main() adds 1 this many times         */
-#define ISR_ADDS          1000U /* the interrupt adds 1 this many times  */
-#define ISR_PERIOD_US     50U   /* time between two interrupts, us       */
-#define WORK_LOOPS        300U  /* length of the slow step of main()     */
+#define JOBS              5U    /* number of jobs                       */
+#define TICK_US           1000U /* time between two timer ticks, us     */
 /* USER CODE END PD */
 
 /* Private macro -------------------------------------------------------------*/
@@ -50,11 +47,30 @@ UART_HandleTypeDef hlpuart1;
 TIM_HandleTypeDef htim2;
 
 /* USER CODE BEGIN PV */
-static volatile uint32_t shared_count; /* the shared counter          */
-static volatile uint32_t lock;         /* 0: free, 1: taken            */
-static volatile uint32_t isr_calls;    /* interrupts in this run       */
-static volatile uint32_t deferred;     /* additions the ISR left       */
-static uint32_t taken;                 /* deferred ones already added  */
+typedef struct
+{
+  const char *name;
+  uint32_t    arrival;          /* ms, from the start of the run      */
+  uint32_t    length;           /* ms of processor time               */
+} job_t;
+
+static const job_t job[JOBS] =
+{
+  { "JOB1", 0U, 4U },
+  { "JOB2", 1U, 1U },
+  { "JOB3", 2U, 7U },
+  { "JOB4", 3U, 2U },
+  { "JOB5", 5U, 3U },
+};
+
+static volatile uint32_t now_ms; /* ticks since the start of a run   */
+static uint32_t order[JOBS];     /* jobs, in the order they end       */
+static uint32_t turn[JOBS];      /* arrival to end, of order[k]       */
+
+static uint32_t queue[JOBS];     /* the ready queue (a ring)          */
+static uint32_t q_head;          /* index of the first job            */
+static uint32_t q_count;         /* jobs in the queue                 */
+static uint32_t next_job;        /* next job that did not arrive      */
 /* USER CODE END PV */
 
 /* Private function prototypes -----------------------------------------------*/
@@ -64,9 +80,10 @@ static void MX_LPUART1_UART_Init(void);
 static void MX_TIM2_Init(void);
 /* USER CODE BEGIN PFP */
 void report(const char *fmt, ...);
-static uint32_t try_lock(void);
-static void     unlock(void);
-static void     add_deferred(void);
+static void     push(uint32_t j);
+static uint32_t pop(void);
+static void     release(uint32_t clock);
+static void     dispatch(void);
 /* USER CODE END PFP */
 
 /* Private user code ---------------------------------------------------------*/
@@ -106,62 +123,29 @@ int main(void)
   MX_LPUART1_UART_Init();
   MX_TIM2_Init();
   /* USER CODE BEGIN 2 */
-  /* PSC = 169 (CubeMX) -> 1 MHz counter clock; ARR = 50 - 1 = 49 -> 50 us */
-  __HAL_TIM_SET_AUTORELOAD(&htim2, ISR_PERIOD_US - 1U);
+  __HAL_TIM_SET_AUTORELOAD(&htim2, TICK_US - 1U);
+  HAL_TIM_Base_Start_IT(&htim2);
   /* USER CODE END 2 */
 
   /* Infinite loop */
   /* USER CODE BEGIN WHILE */
   while (1)
   {
-    shared_count = 0;
-    isr_calls    = 0;
-    deferred     = 0;
-    taken        = 0;
-    lock         = 0;
-    __HAL_TIM_SET_COUNTER(&htim2, 0);
-    HAL_TIM_Base_Start_IT(&htim2);
+    uint32_t sum = 0;
 
-    for (uint32_t n = 0; n < MAIN_ADDS; n++)
+    now_ms = 0;
+    dispatch();
+
+    for (uint32_t k = 0; k < JOBS; k++)
     {
-      uint32_t value;
-
-      if (USE_MUTEX != 0U)                       /* wait for the lock  */
-      {
-        while (try_lock() == 0U) { }
-      }
-
-      /* TODO 1a: read shared_count into 'value'.                     */
-      value = shared_count;
-
-      for (volatile uint32_t w = 0; w < WORK_LOOPS; w++) { } /* slow */
-
-      /* TODO 1b: write value + 1 to shared_count.                    */
-      shared_count = value + 1U;
-
-      if (USE_MUTEX != 0U)
-      {
-        add_deferred();
-        unlock();
-      }
+      const job_t *jb = &job[order[k]];
+      report("%s arrived at %lu finished at %lu total time %lu\r\n",
+             jb->name, (unsigned long)jb->arrival,
+             (unsigned long)(jb->arrival + turn[k]),
+             (unsigned long)turn[k]);
+      sum += turn[k];
     }
-
-    while (isr_calls < ISR_ADDS) { }             /* the last interrupt */
-
-    if (USE_MUTEX != 0U)
-    {
-      while (try_lock() == 0U) { }
-      add_deferred();
-      unlock();
-    }
-
-    uint32_t expected = MAIN_ADDS + ISR_ADDS;
-    report("R main %lu isr %lu expected %lu count %lu lost %lu "
-           "deferred %lu\r\n",
-           (unsigned long)MAIN_ADDS, (unsigned long)ISR_ADDS,
-           (unsigned long)expected, (unsigned long)shared_count,
-           (unsigned long)(expected - shared_count),
-           (unsigned long)deferred);
+    report("SUM FIFO sum %lu\r\n", (unsigned long)sum);
 
     HAL_Delay(2000);
     /* USER CODE END WHILE */
@@ -352,76 +336,77 @@ void report(const char *fmt, ...)
   }
 }
 
-/* ---- your program ------------------------------------------- */
-
-static uint32_t try_lock(void)
-{
-  /* TODO 2a: try to take the lock, and never wait. Use
-   * __LDREXW(), __STREXW(), __CLREX(), and __DMB() on 'lock'.
-   * Return 1 if you took the lock. Return 0 if the lock was
-   * busy, or if the store failed.                                  */
-  if (__LDREXW(&lock) != 0U)        /* busy: drop the exclusive mark */
-  {
-    __CLREX();
-    return 0U;
-  }
-  if (__STREXW(1U, &lock) != 0U)    /* the store failed (an interrupt */
-  {                                 /* came between LDREX and STREX)  */
-    return 0U;
-  }
-  __DMB();                          /* data of the lock after the take */
-  return 1U;
-}
-
-static void unlock(void)
-{
-  /* TODO 2b: free the lock. Use __DMB() first, and then write 0
-   * to 'lock'.                                                     */
-  __DMB();                          /* data written before the release */
-  lock = 0U;
-}
-
-static void add_deferred(void)
-{
-  /* TODO 3a: add to shared_count the additions that the interrupt
-   * could not make. 'deferred' counts them, and 'taken' counts
-   * those that you added already. Read 'deferred' one time only.  */
-  uint32_t d = deferred;            /* one read only */
-  shared_count = shared_count + (d - taken);
-  taken = d;
-}
-
+/* ---- supplied: one tick of 1 ms at each update event of TIM2 --- */
 void HAL_TIM_PeriodElapsedCallback(TIM_HandleTypeDef *htim)
 {
-  if (htim->Instance != TIM2)
+  if (htim->Instance == TIM2)
   {
-    return;
+    now_ms++;
   }
-  isr_calls++;
-  if (isr_calls >= ISR_ADDS)
-  {
-    HAL_TIM_Base_Stop_IT(htim);                  /* the last one       */
-  }
+}
 
-  if (USE_MUTEX == 0U)
+/* ---- supplied: the queue of Task B2 ---------------------------- */
+
+static void push(uint32_t j)
+{
+  queue[(q_head + q_count) % JOBS] = j;
+  q_count++;
+}
+
+static uint32_t pop(void)
+{
+  uint32_t j = queue[q_head];
+  q_head = (q_head + 1U) % JOBS;
+  q_count--;
+  return j;
+}
+
+static void release(uint32_t clock)
+{
+  while ((next_job < JOBS) && (job[next_job].arrival <= clock))
   {
-    /* TODO 1c: add 1 to shared_count.                               */
-    shared_count = shared_count + 1U;
+    push(next_job);
+    next_job++;
   }
-  else
+}
+
+/* ---- your program ------------------------------------------- */
+
+static void dispatch(void)
+{
+  uint32_t clock    = 0U;        /* time of the dispatcher, ms   */
+  uint32_t finished = 0U;        /* jobs that ended so far       */
+  uint32_t j;                    /* the job that runs            */
+
+  q_head   = 0U;                 /* the queue is empty           */
+  q_count  = 0U;
+  next_job = 0U;
+
+  while (finished < JOBS)
   {
-    /* TODO 3b: the interrupt does not wait for the lock.
-     * Call try_lock(). If it returns 1: add 1 to shared_count,
-     * and call unlock(). If it returns 0: add 1 to deferred.        */
-    if (try_lock() != 0U)
+    /* TODO: write one round of the dispatcher. Use release(),
+     * pop(), clock, now_ms, job[], order[], turn[], and finished.
+     * - At the start of each round, call release(clock).
+     * - No job is ready: let 1 ms pass, and start the next round.
+     * - Else: take the first job, and run it to its end. Wait
+     *   until now_ms shows that the job is over. Write its place
+     *   in order[] and turn[].                                     */
+    release(clock);
+
+    if (q_count == 0U)                       /* idle: 1 ms passes   */
     {
-      shared_count = shared_count + 1U;
-      unlock();
+      clock++;
+      while (now_ms < clock) { }
+      continue;
     }
-    else
-    {
-      deferred = deferred + 1U;
-    }
+
+    j = pop();
+    clock += job[j].length;                  /* run to its end      */
+    while (now_ms < clock) { }
+
+    order[finished] = j;
+    turn[finished]  = clock - job[j].arrival;
+    finished++;
   }
 }
 /* USER CODE END 4 */

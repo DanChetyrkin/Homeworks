@@ -1,2 +1,2 @@
-C:/Users/User/Documents/embeded course/lab3partB/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash_ramfunc.c:92:30:HAL_FLASHEx_EnableRunPowerDown	4	static
-C:/Users/User/Documents/embeded course/lab3partB/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash_ramfunc.c:106:30:HAL_FLASHEx_DisableRunPowerDown	4	static
+C:/Users/danch/OneDrive/Desktop/Homeworks/lab/lab3partB/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash_ramfunc.c:92:30:HAL_FLASHEx_EnableRunPowerDown	4	static
+C:/Users/danch/OneDrive/Desktop/Homeworks/lab/lab3partB/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash_ramfunc.c:106:30:HAL_FLASHEx_DisableRunPowerDown	4	static
