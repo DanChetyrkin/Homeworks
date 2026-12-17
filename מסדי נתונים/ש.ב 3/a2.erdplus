@@ -1,0 +1,921 @@
+{
+  "diagramType": 1,
+  "data": {
+    "nodes": [
+      {
+        "id": "m1",
+        "type": "Entity",
+        "data": {
+          "label": "ClusterUser",
+          "type": "Supertype",
+          "totalSpecialization": true,
+          "isSelected": false
+        },
+        "position": {
+          "x": 430,
+          "y": -769
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "m4",
+        "type": "Entity",
+        "data": {
+          "label": "ResearchLab",
+          "type": "Regular",
+          "isSelected": false
+        },
+        "position": {
+          "x": 430,
+          "y": -149
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "m5",
+        "type": "Entity",
+        "data": {
+          "label": "Job",
+          "type": "Regular",
+          "isSelected": false
+        },
+        "position": {
+          "x": -290,
+          "y": -149
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "m6",
+        "type": "Entity",
+        "data": {
+          "label": "GPU",
+          "type": "Weak",
+          "isSelected": false
+        },
+        "position": {
+          "x": -290,
+          "y": 254
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "m7",
+        "type": "Entity",
+        "data": {
+          "label": "ComputeNode",
+          "type": "Regular",
+          "isSelected": false
+        },
+        "position": {
+          "x": 510,
+          "y": 254
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "m2",
+        "type": "Entity",
+        "data": {
+          "label": "Student",
+          "type": "Regular",
+          "parentId": "m1",
+          "isSelected": false
+        },
+        "parentId": "m1",
+        "position": {
+          "x": -320,
+          "y": 310
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "m3",
+        "type": "Entity",
+        "data": {
+          "label": "FacultyMember",
+          "type": "Regular",
+          "parentId": "m1",
+          "isSelected": false
+        },
+        "parentId": "m1",
+        "position": {
+          "x": 320,
+          "y": 310
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "m8",
+        "type": "Relationship",
+        "position": {
+          "x": -290,
+          "y": -521
+        },
+        "data": {
+          "label": "Submits",
+          "sourceEntityDetails": {
+            "id": "m5",
+            "maxCardinality": "Many"
+          },
+          "targetEntityDetails": {
+            "id": "m1",
+            "minCardinality": "Mandatory",
+            "maxCardinality": "One"
+          },
+          "isSelected": false
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "m9",
+        "type": "Relationship",
+        "position": {
+          "x": 222,
+          "y": -304
+        },
+        "data": {
+          "label": "MemberOf",
+          "sourceEntityDetails": {
+            "id": "m2",
+            "maxCardinality": "Many"
+          },
+          "targetEntityDetails": {
+            "id": "m4",
+            "minCardinality": "Mandatory",
+            "maxCardinality": "One"
+          },
+          "isSelected": false
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "m10",
+        "type": "Relationship",
+        "position": {
+          "x": 638,
+          "y": -304
+        },
+        "data": {
+          "label": "Heads",
+          "sourceEntityDetails": {
+            "id": "m4",
+            "maxCardinality": "One"
+          },
+          "targetEntityDetails": {
+            "id": "m3",
+            "minCardinality": "Mandatory",
+            "maxCardinality": "One"
+          },
+          "isSelected": false
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "m11",
+        "type": "Relationship",
+        "position": {
+          "x": 70,
+          "y": -149
+        },
+        "data": {
+          "label": "ChargedTo",
+          "sourceEntityDetails": {
+            "id": "m5",
+            "maxCardinality": "Many"
+          },
+          "targetEntityDetails": {
+            "id": "m4",
+            "maxCardinality": "One"
+          },
+          "isSelected": false
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "m12",
+        "type": "Relationship",
+        "position": {
+          "x": -290,
+          "y": 52.5
+        },
+        "data": {
+          "label": "RunsOn",
+          "sourceEntityDetails": {
+            "id": "m5",
+            "maxCardinality": "Many"
+          },
+          "targetEntityDetails": {
+            "id": "m6",
+            "maxCardinality": "Many"
+          },
+          "isSelected": false
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "m13",
+        "type": "Relationship",
+        "position": {
+          "x": 110,
+          "y": 254
+        },
+        "data": {
+          "label": "Hosts",
+          "sourceEntityDetails": {
+            "id": "m6",
+            "maxCardinality": "Many"
+          },
+          "targetEntityDetails": {
+            "id": "m7",
+            "minCardinality": "Mandatory",
+            "maxCardinality": "One"
+          },
+          "isIdentifying": true,
+          "isSelected": false
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "m14",
+        "parentId": "m1",
+        "type": "Attribute",
+        "position": {
+          "x": -240,
+          "y": -80.6
+        },
+        "data": {
+          "label": "Username",
+          "types": {
+            "Unique": true
+          },
+          "isSelected": false
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "m16",
+        "parentId": "m1",
+        "type": "Attribute",
+        "position": {
+          "x": 0,
+          "y": -124
+        },
+        "data": {
+          "label": "FullName",
+          "types": [],
+          "isSelected": false
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "m18",
+        "parentId": "m1",
+        "type": "Attribute",
+        "position": {
+          "x": 240,
+          "y": -80.6
+        },
+        "data": {
+          "label": "Email",
+          "types": [],
+          "isSelected": false
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "m20",
+        "parentId": "m2",
+        "type": "Attribute",
+        "position": {
+          "x": -208,
+          "y": 49.6
+        },
+        "data": {
+          "label": "Degree",
+          "types": [],
+          "isSelected": false
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "m22",
+        "parentId": "m3",
+        "type": "Attribute",
+        "position": {
+          "x": 240,
+          "y": 0
+        },
+        "data": {
+          "label": "AcademicRank",
+          "types": [],
+          "isSelected": false
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "m24",
+        "parentId": "m4",
+        "type": "Attribute",
+        "position": {
+          "x": -192,
+          "y": 105.4
+        },
+        "data": {
+          "label": "LabName",
+          "types": {
+            "Unique": true
+          },
+          "isSelected": false
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "m26",
+        "parentId": "m4",
+        "type": "Attribute",
+        "position": {
+          "x": 0,
+          "y": 130.2
+        },
+        "data": {
+          "label": "Building",
+          "types": [],
+          "isSelected": false
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "m28",
+        "parentId": "m4",
+        "type": "Attribute",
+        "position": {
+          "x": 224,
+          "y": 86.8
+        },
+        "data": {
+          "label": "MonthlyQuota",
+          "types": [],
+          "isSelected": false
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "m30",
+        "parentId": "m5",
+        "type": "Attribute",
+        "position": {
+          "x": -288,
+          "y": -68.2
+        },
+        "data": {
+          "label": "JobID",
+          "types": {
+            "Unique": true
+          },
+          "isSelected": false
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "m32",
+        "parentId": "m5",
+        "type": "Attribute",
+        "position": {
+          "x": -312,
+          "y": 0
+        },
+        "data": {
+          "label": "SubmitTime",
+          "types": [],
+          "isSelected": false
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "m34",
+        "parentId": "m5",
+        "type": "Attribute",
+        "position": {
+          "x": -288,
+          "y": 68.2
+        },
+        "data": {
+          "label": "RuntimeMinutes",
+          "types": [],
+          "isSelected": false
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "m36",
+        "parentId": "m12",
+        "type": "Attribute",
+        "position": {
+          "x": 272,
+          "y": 0
+        },
+        "data": {
+          "label": "PeakMemoryGB",
+          "types": [],
+          "isSelected": false
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "m38",
+        "parentId": "m6",
+        "type": "Attribute",
+        "position": {
+          "x": -288,
+          "y": -68.2
+        },
+        "data": {
+          "label": "GPUIndex",
+          "types": {
+            "Partially Unique": true
+          },
+          "isSelected": false
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "m40",
+        "parentId": "m6",
+        "type": "Attribute",
+        "position": {
+          "x": -312,
+          "y": 0
+        },
+        "data": {
+          "label": "Model",
+          "types": [],
+          "isSelected": false
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "m42",
+        "parentId": "m6",
+        "type": "Attribute",
+        "position": {
+          "x": -288,
+          "y": 68.2
+        },
+        "data": {
+          "label": "MemoryGB",
+          "types": [],
+          "isSelected": false
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "m44",
+        "parentId": "m7",
+        "type": "Attribute",
+        "position": {
+          "x": 288,
+          "y": -68.2
+        },
+        "data": {
+          "label": "Hostname",
+          "types": {
+            "Unique": true
+          },
+          "isSelected": false
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "m46",
+        "parentId": "m7",
+        "type": "Attribute",
+        "position": {
+          "x": 312,
+          "y": 0
+        },
+        "data": {
+          "label": "RackNumber",
+          "types": [],
+          "isSelected": false
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "m48",
+        "parentId": "m7",
+        "type": "Attribute",
+        "position": {
+          "x": 288,
+          "y": 68.2
+        },
+        "data": {
+          "label": "RamGB",
+          "types": [],
+          "isSelected": false
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": "m1->m2",
+        "type": "Supertype",
+        "source": "m1",
+        "target": "m2",
+        "data": {
+          "label": "Student",
+          "isConnectable": false,
+          "type": "Regular",
+          "parentId": "m1",
+          "isSelected": false,
+          "totalSpecialization": true
+        }
+      },
+      {
+        "id": "m1->m3",
+        "type": "Supertype",
+        "source": "m1",
+        "target": "m3",
+        "data": {
+          "label": "FacultyMember",
+          "isConnectable": false,
+          "type": "Regular",
+          "parentId": "m1",
+          "isSelected": false,
+          "totalSpecialization": true
+        }
+      },
+      {
+        "id": "m8->m5;m5->m1",
+        "type": "Relationship",
+        "source": "m8",
+        "target": "m5",
+        "data": {
+          "id": "m8->m5",
+          "maxCardinality": "Many"
+        }
+      },
+      {
+        "id": "m8->m1;m5->m1",
+        "type": "Relationship",
+        "source": "m8",
+        "target": "m1",
+        "data": {
+          "id": "m8->m1",
+          "minCardinality": "Mandatory",
+          "maxCardinality": "One"
+        }
+      },
+      {
+        "id": "m9->m2;m2->m4",
+        "type": "Relationship",
+        "source": "m9",
+        "target": "m2",
+        "data": {
+          "id": "m9->m2",
+          "maxCardinality": "Many"
+        }
+      },
+      {
+        "id": "m9->m4;m2->m4",
+        "type": "Relationship",
+        "source": "m9",
+        "target": "m4",
+        "data": {
+          "id": "m9->m4",
+          "minCardinality": "Mandatory",
+          "maxCardinality": "One"
+        }
+      },
+      {
+        "id": "m10->m4;m4->m3",
+        "type": "Relationship",
+        "source": "m10",
+        "target": "m4",
+        "data": {
+          "id": "m10->m4",
+          "maxCardinality": "One"
+        }
+      },
+      {
+        "id": "m10->m3;m4->m3",
+        "type": "Relationship",
+        "source": "m10",
+        "target": "m3",
+        "data": {
+          "id": "m10->m3",
+          "minCardinality": "Mandatory",
+          "maxCardinality": "One"
+        }
+      },
+      {
+        "id": "m11->m5;m5->m4",
+        "type": "Relationship",
+        "source": "m11",
+        "target": "m5",
+        "data": {
+          "id": "m11->m5",
+          "maxCardinality": "Many"
+        }
+      },
+      {
+        "id": "m11->m4;m5->m4",
+        "type": "Relationship",
+        "source": "m11",
+        "target": "m4",
+        "data": {
+          "id": "m11->m4",
+          "maxCardinality": "One"
+        }
+      },
+      {
+        "id": "m12->m5;m5->m6",
+        "type": "Relationship",
+        "source": "m12",
+        "target": "m5",
+        "data": {
+          "id": "m12->m5",
+          "maxCardinality": "Many"
+        }
+      },
+      {
+        "id": "m12->m6;m5->m6",
+        "type": "Relationship",
+        "source": "m12",
+        "target": "m6",
+        "data": {
+          "id": "m12->m6",
+          "maxCardinality": "Many"
+        }
+      },
+      {
+        "id": "m13->m6;m6->m7",
+        "type": "Relationship",
+        "source": "m13",
+        "target": "m6",
+        "data": {
+          "id": "m13->m6",
+          "maxCardinality": "Many"
+        }
+      },
+      {
+        "id": "m13->m7;m6->m7",
+        "type": "Relationship",
+        "source": "m13",
+        "target": "m7",
+        "data": {
+          "id": "m13->m7",
+          "minCardinality": "Mandatory",
+          "maxCardinality": "One"
+        }
+      },
+      {
+        "id": "xm15",
+        "type": "Attribute",
+        "source": "m1",
+        "target": "m14"
+      },
+      {
+        "id": "xm17",
+        "type": "Attribute",
+        "source": "m1",
+        "target": "m16"
+      },
+      {
+        "id": "xm19",
+        "type": "Attribute",
+        "source": "m1",
+        "target": "m18"
+      },
+      {
+        "id": "xm21",
+        "type": "Attribute",
+        "source": "m2",
+        "target": "m20"
+      },
+      {
+        "id": "xm23",
+        "type": "Attribute",
+        "source": "m3",
+        "target": "m22"
+      },
+      {
+        "id": "xm25",
+        "type": "Attribute",
+        "source": "m4",
+        "target": "m24"
+      },
+      {
+        "id": "xm27",
+        "type": "Attribute",
+        "source": "m4",
+        "target": "m26"
+      },
+      {
+        "id": "xm29",
+        "type": "Attribute",
+        "source": "m4",
+        "target": "m28"
+      },
+      {
+        "id": "xm31",
+        "type": "Attribute",
+        "source": "m5",
+        "target": "m30"
+      },
+      {
+        "id": "xm33",
+        "type": "Attribute",
+        "source": "m5",
+        "target": "m32"
+      },
+      {
+        "id": "xm35",
+        "type": "Attribute",
+        "source": "m5",
+        "target": "m34"
+      },
+      {
+        "id": "xm37",
+        "type": "Attribute",
+        "source": "m12",
+        "target": "m36"
+      },
+      {
+        "id": "xm39",
+        "type": "Attribute",
+        "source": "m6",
+        "target": "m38"
+      },
+      {
+        "id": "xm41",
+        "type": "Attribute",
+        "source": "m6",
+        "target": "m40"
+      },
+      {
+        "id": "xm43",
+        "type": "Attribute",
+        "source": "m6",
+        "target": "m42"
+      },
+      {
+        "id": "xm45",
+        "type": "Attribute",
+        "source": "m7",
+        "target": "m44"
+      },
+      {
+        "id": "xm47",
+        "type": "Attribute",
+        "source": "m7",
+        "target": "m46"
+      },
+      {
+        "id": "xm49",
+        "type": "Attribute",
+        "source": "m7",
+        "target": "m48"
+      }
+    ],
+    "viewport": {
+      "x": 374,
+      "y": 466.2,
+      "zoom": 0.5
+    }
+  },
+  "name": "a2",
+  "folder": {
+    "name": "Diagrams",
+    "folderType": 1,
+    "depth": 0,
+    "id": 519528
+  },
+  "id": 769109,
+  "updatedAtTimestamp": 1796757034
+}

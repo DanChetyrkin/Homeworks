@@ -1,0 +1,58 @@
+-- Assignment 4, Question 3: the cable car.
+-- State: number of TAs (tn) and students (sn) on the near side, and the side
+-- of the cable car. mt, ms (free, like 'reset' in Practical 3) are the TAs and
+-- students that ride in the next trip; an impossible choice changes nothing.
+
+MODULE main
+
+DEFINE
+    -- ========== PARAMETERS: edit these lines ==========
+    NT     := 3;    -- number of TAs
+    NS     := 6;    -- number of students
+    CAP    := 3;    -- capacity of the cable car
+    FACTOR := 2;    -- at most FACTOR students per TA
+    -- ==================================================
+
+VAR
+    tn  : 0..3;     -- EDIT: 0..NT   TAs on the near side
+    sn  : 0..6;     -- EDIT: 0..NS   students on the near side
+    car : boolean;  -- FALSE = near side, TRUE = far side
+    mt  : 0..3;     -- EDIT: 0..CAP  TAs in the next trip
+    ms  : 0..3;     -- EDIT: 0..CAP  students in the next trip
+
+DEFINE
+    tf := NT - tn;  -- TAs on the far side
+    sf := NS - sn;  -- students on the far side
+
+    at_car_t := case !car : tn; TRUE : tf; esac;
+    at_car_s := case !car : sn; TRUE : sf; esac;
+
+    -- possible trip: not empty, at most CAP riders, riders are at the car
+    trip := mt + ms >= 1 & mt + ms <= CAP & mt <= at_car_t & ms <= at_car_s;
+
+    safety := (tn = 0 | sn <= FACTOR * tn) & (tf = 0 | sf <= FACTOR * tf);
+    final_reachability := tn = 0 & sn = 0;
+
+ASSIGN
+    init(tn)  := NT;
+    init(sn)  := NS;
+    init(car) := FALSE;
+
+    next(car) := case trip : !car; TRUE : car; esac;
+
+    next(tn) := case
+        trip & !car : tn - mt;
+        trip &  car : tn + mt;
+        TRUE        : tn;
+    esac;
+
+    next(sn) := case
+        trip & !car : sn - ms;
+        trip &  car : sn + ms;
+        TRUE        : sn;
+    esac;
+
+-- Can everybody reach the far side safely?  Is there a path with
+-- E [ safety U final_reachability ] ?  We check the negation: if it is
+-- false, the counterexample nuXmv prints is such a path (the list of trips).
+CTLSPEC !E [ safety U final_reachability ]

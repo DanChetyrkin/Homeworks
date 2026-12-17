@@ -1,0 +1,60 @@
+-- Assignment 4, Question 4(a): the traffic-light intersection of Question 1
+-- (original controller), with its initial condition.
+--
+-- Light names: red / green / yellow (the letters G, Y, X, F, ... are
+-- temporal operators in nuXmv, so they cannot be used as values).
+
+MODULE main
+
+VAR
+    l1   : {red, green, yellow};   -- light L1
+    l2   : {red, green, yellow};   -- light L2
+    turn : 1..2;                   -- controller bit t
+    mv   : 1..2;                   -- which light moved in the step that led to
+                                   -- this state (like 'carry' in the ferryman
+                                   -- model); it has no meaning in the initial state
+
+DEFINE
+    -- light i can move: either it is not red (G->Y and Y->R are always
+    -- enabled) or it is red and it is its turn (R->G needs t = i)
+    en1 := l1 != red | turn = 1;
+    en2 := l2 != red | turn = 2;
+
+    -- the property: the two lights are never lit at the same time
+    p := !(l1 != red & l2 != red);
+
+ASSIGN
+    init(l1)   := red;
+    init(l2)   := red;
+    init(turn) := 1;
+
+    -- in every step exactly one light moves: an enabled light is chosen
+    -- nondeterministically (in every state at least one light is enabled)
+    next(mv) := case
+        en1 & en2 : {1, 2};
+        en1       : 1;
+        TRUE      : 2;
+    esac;
+
+    next(l1) := case
+        next(mv) = 1 & l1 = red    : green;    -- R -> G   (enabled only if t = 1)
+        next(mv) = 1 & l1 = green  : yellow;   -- G -> Y
+        next(mv) = 1 & l1 = yellow : red;      -- Y -> R   (t := 2)
+        TRUE                       : l1;
+    esac;
+
+    next(l2) := case
+        next(mv) = 2 & l2 = red    : green;    -- R -> G   (enabled only if t = 2)
+        next(mv) = 2 & l2 = green  : yellow;   -- G -> Y
+        next(mv) = 2 & l2 = yellow : red;      -- Y -> R   (t := 1)
+        TRUE                       : l2;
+    esac;
+
+    next(turn) := case
+        next(mv) = 1 & l1 = yellow : 2;        -- L1: Y -> R hands the turn to L2
+        next(mv) = 2 & l2 = yellow : 1;        -- L2: Y -> R hands the turn to L1
+        TRUE                       : turn;
+    esac;
+
+-- Specification
+LTLSPEC G p

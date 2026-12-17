@@ -1,0 +1,1002 @@
+{
+  "diagramType": 1,
+  "data": {
+    "nodes": [
+      {
+        "id": "n1",
+        "type": "Entity",
+        "data": {
+          "label": "Lecturer",
+          "type": "Regular",
+          "isSelected": false
+        },
+        "position": {
+          "x": -50,
+          "y": -645
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "n2",
+        "type": "Entity",
+        "data": {
+          "label": "Course",
+          "type": "Regular",
+          "isSelected": false
+        },
+        "position": {
+          "x": -50,
+          "y": -335
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "n3",
+        "type": "Entity",
+        "data": {
+          "label": "Student",
+          "type": "Supertype",
+          "isSelected": false
+        },
+        "position": {
+          "x": 910,
+          "y": -335
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "n4",
+        "type": "Entity",
+        "data": {
+          "label": "Assignment",
+          "type": "Weak",
+          "isSelected": false
+        },
+        "position": {
+          "x": -50,
+          "y": -25
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "n6",
+        "type": "Entity",
+        "data": {
+          "label": "Submission",
+          "type": "Regular",
+          "isSelected": false
+        },
+        "position": {
+          "x": 510,
+          "y": 285
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "n7",
+        "type": "Entity",
+        "data": {
+          "label": "ProgrammingLanguage",
+          "type": "Regular",
+          "isSelected": false
+        },
+        "position": {
+          "x": 510,
+          "y": 595
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "n5",
+        "type": "Entity",
+        "data": {
+          "label": "TeachingAssistant",
+          "type": "Regular",
+          "parentId": "n3",
+          "isSelected": false
+        },
+        "parentId": "n3",
+        "position": {
+          "x": 0,
+          "y": 310
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "n8",
+        "type": "Relationship",
+        "position": {
+          "x": -50,
+          "y": -490
+        },
+        "data": {
+          "label": "Coordinates",
+          "sourceEntityDetails": {
+            "id": "n2",
+            "maxCardinality": "Many"
+          },
+          "targetEntityDetails": {
+            "id": "n1",
+            "minCardinality": "Mandatory",
+            "maxCardinality": "One"
+          },
+          "isSelected": false
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "n9",
+        "type": "Relationship",
+        "position": {
+          "x": 430,
+          "y": -335
+        },
+        "data": {
+          "label": "EnrolledIn",
+          "sourceEntityDetails": {
+            "id": "n3",
+            "maxCardinality": "Many"
+          },
+          "targetEntityDetails": {
+            "id": "n2",
+            "maxCardinality": "Many"
+          },
+          "isSelected": false
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "n10",
+        "type": "Relationship",
+        "position": {
+          "x": -50,
+          "y": -180
+        },
+        "data": {
+          "label": "Publishes",
+          "sourceEntityDetails": {
+            "id": "n4",
+            "maxCardinality": "Many"
+          },
+          "targetEntityDetails": {
+            "id": "n2",
+            "minCardinality": "Mandatory",
+            "maxCardinality": "One"
+          },
+          "isIdentifying": true,
+          "isSelected": false
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "n11",
+        "type": "Relationship",
+        "position": {
+          "x": 430,
+          "y": -25
+        },
+        "data": {
+          "label": "Checks",
+          "sourceEntityDetails": {
+            "id": "n4",
+            "maxCardinality": "Many"
+          },
+          "targetEntityDetails": {
+            "id": "n5",
+            "maxCardinality": "One"
+          },
+          "isSelected": false
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "n12",
+        "type": "Relationship",
+        "position": {
+          "x": 206,
+          "y": 130
+        },
+        "data": {
+          "label": "SubmittedFor",
+          "sourceEntityDetails": {
+            "id": "n6",
+            "maxCardinality": "Many"
+          },
+          "targetEntityDetails": {
+            "id": "n4",
+            "minCardinality": "Mandatory",
+            "maxCardinality": "One"
+          },
+          "isSelected": false
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "n13",
+        "type": "Relationship",
+        "position": {
+          "x": 1230,
+          "y": 68
+        },
+        "data": {
+          "label": "Makes",
+          "sourceEntityDetails": {
+            "id": "n6",
+            "maxCardinality": "Many"
+          },
+          "targetEntityDetails": {
+            "id": "n3",
+            "minCardinality": "Mandatory",
+            "maxCardinality": "One"
+          },
+          "isSelected": false
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "n14",
+        "type": "Relationship",
+        "position": {
+          "x": 510,
+          "y": 440
+        },
+        "data": {
+          "label": "WrittenIn",
+          "sourceEntityDetails": {
+            "id": "n6",
+            "maxCardinality": "Many"
+          },
+          "targetEntityDetails": {
+            "id": "n7",
+            "minCardinality": "Mandatory",
+            "maxCardinality": "One"
+          },
+          "isSelected": false
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "n15",
+        "parentId": "n1",
+        "type": "Attribute",
+        "position": {
+          "x": -224,
+          "y": -86.8
+        },
+        "data": {
+          "label": "EmployeeID",
+          "types": {
+            "Unique": true
+          },
+          "isSelected": false
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "n17",
+        "parentId": "n1",
+        "type": "Attribute",
+        "position": {
+          "x": 0,
+          "y": -124
+        },
+        "data": {
+          "label": "FullName",
+          "types": [],
+          "isSelected": false
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "n19",
+        "parentId": "n1",
+        "type": "Attribute",
+        "position": {
+          "x": 224,
+          "y": -86.8
+        },
+        "data": {
+          "label": "Office",
+          "types": [],
+          "isSelected": false
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "n21",
+        "parentId": "n2",
+        "type": "Attribute",
+        "position": {
+          "x": -272,
+          "y": -68.2
+        },
+        "data": {
+          "label": "CourseNumber",
+          "types": {
+            "Unique": true
+          },
+          "isSelected": false
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "n23",
+        "parentId": "n2",
+        "type": "Attribute",
+        "position": {
+          "x": -304,
+          "y": 0
+        },
+        "data": {
+          "label": "CourseName",
+          "types": [],
+          "isSelected": false
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "n25",
+        "parentId": "n2",
+        "type": "Attribute",
+        "position": {
+          "x": -272,
+          "y": 68.2
+        },
+        "data": {
+          "label": "Credits",
+          "types": [],
+          "isSelected": false
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "n27",
+        "parentId": "n9",
+        "type": "Attribute",
+        "position": {
+          "x": -112,
+          "y": -117.8
+        },
+        "data": {
+          "label": "Semester",
+          "types": [],
+          "isSelected": false
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "n29",
+        "parentId": "n9",
+        "type": "Attribute",
+        "position": {
+          "x": 112,
+          "y": -117.8
+        },
+        "data": {
+          "label": "FinalGrade",
+          "types": [],
+          "isSelected": false
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "n31",
+        "parentId": "n3",
+        "type": "Attribute",
+        "position": {
+          "x": -112,
+          "y": -124
+        },
+        "data": {
+          "label": "StudentID",
+          "types": {
+            "Unique": true
+          },
+          "isSelected": false
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "n33",
+        "parentId": "n3",
+        "type": "Attribute",
+        "position": {
+          "x": 112,
+          "y": -124
+        },
+        "data": {
+          "label": "FullName",
+          "types": [],
+          "isSelected": false
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "n35",
+        "parentId": "n3",
+        "type": "Attribute",
+        "position": {
+          "x": 272,
+          "y": -37.2
+        },
+        "data": {
+          "label": "Email",
+          "types": [],
+          "isSelected": false
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "n37",
+        "parentId": "n5",
+        "type": "Attribute",
+        "position": {
+          "x": -144,
+          "y": 99.2
+        },
+        "data": {
+          "label": "HourlyWage",
+          "types": [],
+          "isSelected": false
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "n39",
+        "parentId": "n4",
+        "type": "Attribute",
+        "position": {
+          "x": -272,
+          "y": -68.2
+        },
+        "data": {
+          "label": "AssignmentNo",
+          "types": {
+            "Partially Unique": true
+          },
+          "isSelected": false
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "n41",
+        "parentId": "n4",
+        "type": "Attribute",
+        "position": {
+          "x": -304,
+          "y": 0
+        },
+        "data": {
+          "label": "Title",
+          "types": [],
+          "isSelected": false
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "n43",
+        "parentId": "n4",
+        "type": "Attribute",
+        "position": {
+          "x": -272,
+          "y": 68.2
+        },
+        "data": {
+          "label": "DueDate",
+          "types": [],
+          "isSelected": false
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "n45",
+        "parentId": "n6",
+        "type": "Attribute",
+        "position": {
+          "x": -272,
+          "y": 37.2
+        },
+        "data": {
+          "label": "SubmissionID",
+          "types": {
+            "Unique": true
+          },
+          "isSelected": false
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "n47",
+        "parentId": "n6",
+        "type": "Attribute",
+        "position": {
+          "x": 272,
+          "y": 37.2
+        },
+        "data": {
+          "label": "SubmittedAt",
+          "types": [],
+          "isSelected": false
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "n49",
+        "parentId": "n6",
+        "type": "Attribute",
+        "position": {
+          "x": -224,
+          "y": 111.6
+        },
+        "data": {
+          "label": "Score",
+          "types": [],
+          "isSelected": false
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "n51",
+        "parentId": "n7",
+        "type": "Attribute",
+        "position": {
+          "x": -272,
+          "y": 37.2
+        },
+        "data": {
+          "label": "LanguageName",
+          "types": {
+            "Unique": true
+          },
+          "isSelected": false
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "n53",
+        "parentId": "n7",
+        "type": "Attribute",
+        "position": {
+          "x": 272,
+          "y": 37.2
+        },
+        "data": {
+          "label": "CompilerVersion",
+          "types": [],
+          "isSelected": false
+        },
+        "selected": false,
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": "n3->n5",
+        "type": "Supertype",
+        "source": "n3",
+        "target": "n5",
+        "data": {
+          "label": "TeachingAssistant",
+          "isConnectable": false,
+          "type": "Regular",
+          "parentId": "n3",
+          "isSelected": false
+        }
+      },
+      {
+        "id": "n8->n2;n2->n1",
+        "type": "Relationship",
+        "source": "n8",
+        "target": "n2",
+        "data": {
+          "id": "n8->n2",
+          "maxCardinality": "Many"
+        }
+      },
+      {
+        "id": "n8->n1;n2->n1",
+        "type": "Relationship",
+        "source": "n8",
+        "target": "n1",
+        "data": {
+          "id": "n8->n1",
+          "minCardinality": "Mandatory",
+          "maxCardinality": "One"
+        }
+      },
+      {
+        "id": "n9->n3;n3->n2",
+        "type": "Relationship",
+        "source": "n9",
+        "target": "n3",
+        "data": {
+          "id": "n9->n3",
+          "maxCardinality": "Many"
+        }
+      },
+      {
+        "id": "n9->n2;n3->n2",
+        "type": "Relationship",
+        "source": "n9",
+        "target": "n2",
+        "data": {
+          "id": "n9->n2",
+          "maxCardinality": "Many"
+        }
+      },
+      {
+        "id": "n10->n4;n4->n2",
+        "type": "Relationship",
+        "source": "n10",
+        "target": "n4",
+        "data": {
+          "id": "n10->n4",
+          "maxCardinality": "Many"
+        }
+      },
+      {
+        "id": "n10->n2;n4->n2",
+        "type": "Relationship",
+        "source": "n10",
+        "target": "n2",
+        "data": {
+          "id": "n10->n2",
+          "minCardinality": "Mandatory",
+          "maxCardinality": "One"
+        }
+      },
+      {
+        "id": "n11->n4;n4->n5",
+        "type": "Relationship",
+        "source": "n11",
+        "target": "n4",
+        "data": {
+          "id": "n11->n4",
+          "maxCardinality": "Many"
+        }
+      },
+      {
+        "id": "n11->n5;n4->n5",
+        "type": "Relationship",
+        "source": "n11",
+        "target": "n5",
+        "data": {
+          "id": "n11->n5",
+          "maxCardinality": "One"
+        }
+      },
+      {
+        "id": "n12->n6;n6->n4",
+        "type": "Relationship",
+        "source": "n12",
+        "target": "n6",
+        "data": {
+          "id": "n12->n6",
+          "maxCardinality": "Many"
+        }
+      },
+      {
+        "id": "n12->n4;n6->n4",
+        "type": "Relationship",
+        "source": "n12",
+        "target": "n4",
+        "data": {
+          "id": "n12->n4",
+          "minCardinality": "Mandatory",
+          "maxCardinality": "One"
+        }
+      },
+      {
+        "id": "n13->n6;n6->n3",
+        "type": "Relationship",
+        "source": "n13",
+        "target": "n6",
+        "data": {
+          "id": "n13->n6",
+          "maxCardinality": "Many"
+        }
+      },
+      {
+        "id": "n13->n3;n6->n3",
+        "type": "Relationship",
+        "source": "n13",
+        "target": "n3",
+        "data": {
+          "id": "n13->n3",
+          "minCardinality": "Mandatory",
+          "maxCardinality": "One"
+        }
+      },
+      {
+        "id": "n14->n6;n6->n7",
+        "type": "Relationship",
+        "source": "n14",
+        "target": "n6",
+        "data": {
+          "id": "n14->n6",
+          "maxCardinality": "Many"
+        }
+      },
+      {
+        "id": "n14->n7;n6->n7",
+        "type": "Relationship",
+        "source": "n14",
+        "target": "n7",
+        "data": {
+          "id": "n14->n7",
+          "minCardinality": "Mandatory",
+          "maxCardinality": "One"
+        }
+      },
+      {
+        "id": "xn16",
+        "type": "Attribute",
+        "source": "n1",
+        "target": "n15"
+      },
+      {
+        "id": "xn18",
+        "type": "Attribute",
+        "source": "n1",
+        "target": "n17"
+      },
+      {
+        "id": "xn20",
+        "type": "Attribute",
+        "source": "n1",
+        "target": "n19"
+      },
+      {
+        "id": "xn22",
+        "type": "Attribute",
+        "source": "n2",
+        "target": "n21"
+      },
+      {
+        "id": "xn24",
+        "type": "Attribute",
+        "source": "n2",
+        "target": "n23"
+      },
+      {
+        "id": "xn26",
+        "type": "Attribute",
+        "source": "n2",
+        "target": "n25"
+      },
+      {
+        "id": "xn28",
+        "type": "Attribute",
+        "source": "n9",
+        "target": "n27"
+      },
+      {
+        "id": "xn30",
+        "type": "Attribute",
+        "source": "n9",
+        "target": "n29"
+      },
+      {
+        "id": "xn32",
+        "type": "Attribute",
+        "source": "n3",
+        "target": "n31"
+      },
+      {
+        "id": "xn34",
+        "type": "Attribute",
+        "source": "n3",
+        "target": "n33"
+      },
+      {
+        "id": "xn36",
+        "type": "Attribute",
+        "source": "n3",
+        "target": "n35"
+      },
+      {
+        "id": "xn38",
+        "type": "Attribute",
+        "source": "n5",
+        "target": "n37"
+      },
+      {
+        "id": "xn40",
+        "type": "Attribute",
+        "source": "n4",
+        "target": "n39"
+      },
+      {
+        "id": "xn42",
+        "type": "Attribute",
+        "source": "n4",
+        "target": "n41"
+      },
+      {
+        "id": "xn44",
+        "type": "Attribute",
+        "source": "n4",
+        "target": "n43"
+      },
+      {
+        "id": "xn46",
+        "type": "Attribute",
+        "source": "n6",
+        "target": "n45"
+      },
+      {
+        "id": "xn48",
+        "type": "Attribute",
+        "source": "n6",
+        "target": "n47"
+      },
+      {
+        "id": "xn50",
+        "type": "Attribute",
+        "source": "n6",
+        "target": "n49"
+      },
+      {
+        "id": "xn52",
+        "type": "Attribute",
+        "source": "n7",
+        "target": "n51"
+      },
+      {
+        "id": "xn54",
+        "type": "Attribute",
+        "source": "n7",
+        "target": "n53"
+      }
+    ],
+    "viewport": {
+      "x": 252,
+      "y": 357.7,
+      "zoom": 0.5
+    }
+  },
+  "name": "a1",
+  "folder": {
+    "name": "Diagrams",
+    "folderType": 1,
+    "depth": 0,
+    "id": 519528
+  },
+  "id": 769100,
+  "updatedAtTimestamp": 1796756976
+}

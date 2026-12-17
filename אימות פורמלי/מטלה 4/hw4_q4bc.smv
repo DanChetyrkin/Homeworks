@@ -1,0 +1,71 @@
+-- Assignment 4, Questions 4(b) and 4(c): checking the conditions of the
+-- rules binv and inv for the traffic-light intersection (original controller).
+--
+-- This model has NO init(...) for l1, l2, turn: every state is initial.
+-- So a formula without temporal operators is checked in every state, and
+-- G (...) is checked along all paths from every state (also unreachable ones).
+
+MODULE main
+
+VAR
+    l1   : {red, green, yellow};   -- light L1
+    l2   : {red, green, yellow};   -- light L2
+    turn : 1..2;                   -- controller bit t
+    mv   : 1..2;                   -- which light moved in the step that led to
+                                   -- this state (does not influence the next step)
+
+DEFINE
+    en1 := l1 != red | turn = 1;
+    en2 := l2 != red | turn = 2;
+
+    -- initial condition (Theta)
+    theta := l1 = red & l2 = red & turn = 1;
+
+    -- property p
+    p := !(l1 != red & l2 != red);
+
+    -- invariant candidate phi of Question 2(b):
+    -- "L2 is red and it is L1's turn, or L1 is red and it is L2's turn"
+    phi := (l2 = red & turn = 1) | (l1 = red & turn = 2);
+
+ASSIGN
+    -- same transition relation as in hw4_q4a.smv
+    next(mv) := case
+        en1 & en2 : {1, 2};
+        en1       : 1;
+        TRUE      : 2;
+    esac;
+
+    next(l1) := case
+        next(mv) = 1 & l1 = red    : green;
+        next(mv) = 1 & l1 = green  : yellow;
+        next(mv) = 1 & l1 = yellow : red;
+        TRUE                       : l1;
+    esac;
+
+    next(l2) := case
+        next(mv) = 2 & l2 = red    : green;
+        next(mv) = 2 & l2 = green  : yellow;
+        next(mv) = 2 & l2 = yellow : red;
+        TRUE                       : l2;
+    esac;
+
+    next(turn) := case
+        next(mv) = 1 & l1 = yellow : 2;
+        next(mv) = 2 & l2 = yellow : 1;
+        TRUE                       : turn;
+    esac;
+
+-- ---------- Question 4(b): rule binv (phi = p) ----------
+-- I1: Theta -> p
+LTLSPEC theta -> p
+-- I2: p & rho -> p'
+LTLSPEC G (p -> X p)
+
+-- ---------- Question 4(c): rule inv with phi ----------
+-- I1: Theta -> phi
+LTLSPEC theta -> phi
+-- I2: phi & rho -> phi'
+LTLSPEC G (phi -> X phi)
+-- I3: phi -> p
+LTLSPEC G (phi -> p)
