@@ -31,7 +31,11 @@
 
 /* Private define ------------------------------------------------------------*/
 /* USER CODE BEGIN PD */
-#define SHOW_STAIRCASE 0              /* 0: the square, 1: the staircase */
+/* 170 MHz / ((0 + 1) * (1699 + 1)) = 100 kS/s */
+#define TIM6_PSC_VALUE  0U
+#define TIM6_ARR_VALUE  1699U
+/* TEN1, TEN2 = 1 and TSEL1 = TSEL2 = 7 (TIM6 TRGO), with EN1 = EN2 = 0 */
+#define DAC_CR_TRIGGER  0x001E001EUL
 /* USER CODE END PD */
 
 /* Private macro -------------------------------------------------------------*/
@@ -42,7 +46,7 @@
 /* Private variables ---------------------------------------------------------*/
 
 /* USER CODE BEGIN PV */
-
+static volatile uint32_t sample_index;    /* 0 to 63 */
 /* USER CODE END PV */
 
 /* Private function prototypes -----------------------------------------------*/
@@ -54,21 +58,30 @@ static void MX_GPIO_Init(void);
 
 /* Private user code ---------------------------------------------------------*/
 /* USER CODE BEGIN 0 */
-/* The cycle counter (Lab 2), and a busy-wait delay in microseconds */
-static void cycle_counter_start(void)
+/* The busy pin PA10: high while the interrupt handler runs */
+#define BUSY_HIGH()  (GPIOA->BSRR = GPIO_BSRR_BS10)
+#define BUSY_LOW()   (GPIOA->BSRR = GPIO_BSRR_BR10)
+
+static void busy_init(void)
 {
-  CoreDebug->DEMCR |= CoreDebug_DEMCR_TRCENA_Msk; /* DWT on */
-  DWT->CYCCNT = 0;
-  DWT->CTRL |= DWT_CTRL_CYCCNTENA_Msk;            /* counter on */
+  RCC->AHB2ENR |= RCC_AHB2ENR_GPIOAEN;            /* port A clock on */
+  (void)RCC->AHB2ENR;                             /* wait until it is on */
+  GPIOA->MODER = (GPIOA->MODER & ~GPIO_MODER_MODE10)
+               | (1UL << GPIO_MODER_MODE10_Pos);  /* PA10: output */
 }
 
-static void delay_us(uint32_t microseconds)
+/* One period of a sine in 64 DAC codes, 2048 +/- 2047 */
+static uint16_t sine_table[64];
+
+static void table_init(void)
 {
-  uint32_t start = DWT->CYCCNT;
-  while ((DWT->CYCCNT - start) < microseconds * 170UL) { }
+  for (uint32_t i = 0; i < 64U; i++) {
+    float angle = 6.2831853f * (float)i / 64.0f;
+    sine_table[i] = (uint16_t)(2048.0f + 2047.0f * sinf(angle));
+  }
 }
 
-static void dac_init(void)               /* DAC1 on PA4 and PA5, buffer on */
+static void dac_init(void)               /* as in Task A1, with the trigger */
 {
   /* (a) Clocks of port A and DAC1 */
   RCC->AHB2ENR |= RCC_AHB2ENR_GPIOAEN | RCC_AHB2ENR_DAC1EN;
@@ -81,10 +94,40 @@ static void dac_init(void)               /* DAC1 on PA4 and PA5, buffer on */
    *     160 MHz), MODE1 = MODE2 = 000: buffer on, output to the pin */
   DAC1->MCR = (2UL << DAC_MCR_HFSEL_Pos);
 
+  /* (c2) The trigger, before EN: TEN = 1 and TSEL = 7 (TIM6 TRGO), both channels */
+  DAC1->CR = DAC_CR_TRIGGER;
+
   /* (d) Both channels on, then wait until they are ready */
   DAC1->CR |= DAC_CR_EN1 | DAC_CR_EN2;
   while ((DAC1->SR & (DAC_SR_DAC1RDY | DAC_SR_DAC2RDY))
          != (DAC_SR_DAC1RDY | DAC_SR_DAC2RDY)) { }
+}
+
+static void tim6_init(void)              /* an update event at each sample */
+{
+  RCC->APB1ENR1 |= RCC_APB1ENR1_TIM6EN;           /* TIM6 clock on */
+  (void)RCC->APB1ENR1;                            /* wait until it is on */
+  TIM6->PSC = TIM6_PSC_VALUE;
+  TIM6->ARR = TIM6_ARR_VALUE;
+  TIM6->CR2 = (TIM6->CR2 & ~TIM_CR2_MMS)
+            | (2UL << TIM_CR2_MMS_Pos);           /* 010: TRGO on update */
+  TIM6->DIER |= TIM_DIER_UIE;                     /* interrupt on update */
+  NVIC_EnableIRQ(TIM6_DAC_IRQn);
+  TIM6->CR1 |= TIM_CR1_CEN;                       /* start counting */
+}
+
+void TIM6_DAC_IRQHandler(void)           /* one sample of X and Y */
+{
+  BUSY_HIGH();
+  TIM6->SR = ~TIM_SR_UIF;                         /* 0 clears UIF, 1 leaves the rest */
+
+  uint32_t i = sample_index;
+  /* X = sine (bits 11 to 0), Y = cosine (bits 27 to 16): 16 samples = 90 degrees */
+  DAC1->DHR12RD = (uint32_t)sine_table[i]
+                | ((uint32_t)sine_table[(i + 16U) % 64U] << 16);
+
+  sample_index = (i + 1U) % 64U;                  /* from 63 back to 0 */
+  BUSY_LOW();
 }
 /* USER CODE END 0 */
 
@@ -118,37 +161,16 @@ int main(void)
   /* Initialize all configured peripherals */
   MX_GPIO_Init();
   /* USER CODE BEGIN 2 */
-  cycle_counter_start();
+  busy_init();
+  table_init();
   dac_init();
+  tim6_init();
   /* USER CODE END 2 */
 
   /* Infinite loop */
   /* USER CODE BEGIN WHILE */
   while (1)
   {
-#if SHOW_STAIRCASE == 0
-    /* (a) The square: from one corner to the next, only one coordinate changes */
-    DAC1->DHR12R1 = 800U;             /* (800, 800) */
-    DAC1->DHR12R2 = 800U;
-    delay_us(250);
-    DAC1->DHR12R1 = 3300U;            /* (3300, 800) */
-    DAC1->DHR12R2 = 800U;
-    delay_us(250);
-    DAC1->DHR12R1 = 3300U;            /* (3300, 3300) */
-    DAC1->DHR12R2 = 3300U;
-    delay_us(250);
-    DAC1->DHR12R1 = 800U;             /* (800, 3300) */
-    DAC1->DHR12R2 = 3300U;
-    delay_us(250);
-#else
-    /* (b) The staircase: 0, 256, ..., 3840, and then 4095, on channel 1 */
-    for (uint32_t code = 0U; code <= 3840U; code += 256U) {
-      DAC1->DHR12R1 = code;
-      delay_us(100);
-    }
-    DAC1->DHR12R1 = 4095U;
-    delay_us(100);
-#endif
     /* USER CODE END WHILE */
 
     /* USER CODE BEGIN 3 */
