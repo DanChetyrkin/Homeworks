@@ -35,7 +35,7 @@
 /* Private define ------------------------------------------------------------*/
 /* USER CODE BEGIN PD */
 /* the names of the partners, at most 6 letters each */
-#define NAME        "RON"
+#define NAME        "RON DAN"
 #define MAX_POINTS  2000U
 /* USER CODE END PD */
 

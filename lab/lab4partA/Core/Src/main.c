@@ -36,6 +36,10 @@
 #define TIM6_ARR_VALUE  1699U
 /* TEN1, TEN2 = 1 and TSEL1 = TSEL2 = 7 (TIM6 TRGO), with EN1 = EN2 = 0 */
 #define DAC_CR_TRIGGER  0x001E001EUL
+
+#define PHASE_STEP      0x04000000UL  /* 2^32 / 64 */
+/* 0 table, 1 float, 2 float with 2048.0, 3 double, 4 CORDIC */
+#define SAMPLE_METHOD   3
 /* USER CODE END PD */
 
 /* Private macro -------------------------------------------------------------*/
@@ -46,7 +50,8 @@
 /* Private variables ---------------------------------------------------------*/
 
 /* USER CODE BEGIN PV */
-static volatile uint32_t sample_index;    /* 0 to 63 */
+static volatile uint32_t phase;           /* 2^32 = one period */
+static volatile uint32_t loops;           /* passes of the main loop */
 /* USER CODE END PV */
 
 /* Private function prototypes -----------------------------------------------*/
@@ -78,6 +83,58 @@ static void table_init(void)
   for (uint32_t i = 0; i < 64U; i++) {
     float angle = 6.2831853f * (float)i / 64.0f;
     sine_table[i] = (uint16_t)(2048.0f + 2047.0f * sinf(angle));
+  }
+}
+
+#define TWO_PI_OVER_2_32   1.4629180792671596e-9  /* 2 pi / 2^32 */
+#define TWO_PI_OVER_2_32F  1.4629181e-9f          /* the same, float */
+
+static uint32_t sample_table(uint32_t p)              /* 0: the table */
+{
+  return sine_table[p >> 26];                         /* the top 6 bits */
+}
+
+static uint32_t sample_float(uint32_t p)              /* 1: float, on the FPU */
+{
+  float angle = (float)p * TWO_PI_OVER_2_32F;
+  return (uint32_t)(2048.0f + 2047.0f * sinf(angle));
+}
+
+static uint32_t sample_float_one_double(uint32_t p)   /* 2: one f is missing */
+{
+  float angle = (float)p * TWO_PI_OVER_2_32F;
+  return (uint32_t)(2048.0 + 2047.0f * sinf(angle));  /* 2048.0 is a double */
+}
+
+static uint32_t sample_double(uint32_t p)             /* 3: double, in software */
+{
+  double angle = (double)p * TWO_PI_OVER_2_32;
+  return (uint32_t)(2048.0 + 2047.0 * sin(angle));
+}
+
+static uint32_t sample_cordic(uint32_t p)             /* 4: the CORDIC unit */
+{
+  CORDIC->WDATA = p;                                  /* angle / pi in q1.31: starts */
+  int32_t sine = (int32_t)CORDIC->RDATA;              /* the bus waits for the result */
+  return (uint32_t)(2048 + (sine >> 20));
+}
+
+static void cordic_init(void)
+{
+  RCC->AHB1ENR |= RCC_AHB1ENR_CORDICEN;               /* CORDIC clock on */
+  (void)RCC->AHB1ENR;                                 /* wait until it is on */
+  CORDIC->CSR = 0x00000061UL;                         /* PRECISION = 6, FUNC = 1 (sine) */
+}
+
+/* The method of SAMPLE_METHOD */
+static uint32_t sample(uint32_t p)
+{
+  switch (SAMPLE_METHOD) {
+  case 0: return sample_table(p);
+  case 1: return sample_float(p);
+  case 2: return sample_float_one_double(p);
+  case 3: return sample_double(p);
+  default: return sample_cordic(p);
   }
 }
 
@@ -116,17 +173,12 @@ static void tim6_init(void)              /* an update event at each sample */
   TIM6->CR1 |= TIM_CR1_CEN;                       /* start counting */
 }
 
-void TIM6_DAC_IRQHandler(void)           /* one sample of X and Y */
+void TIM6_DAC_IRQHandler(void)           /* one sample of channel 1 */
 {
   BUSY_HIGH();
   TIM6->SR = ~TIM_SR_UIF;                         /* 0 clears UIF, 1 leaves the rest */
-
-  uint32_t i = sample_index;
-  /* X = sine (bits 11 to 0), Y = cosine (bits 27 to 16): 16 samples = 90 degrees */
-  DAC1->DHR12RD = (uint32_t)sine_table[i]
-                | ((uint32_t)sine_table[(i + 16U) % 64U] << 16);
-
-  sample_index = (i + 1U) % 64U;                  /* from 63 back to 0 */
+  phase += PHASE_STEP;                            /* wraps at 2^32: one period */
+  DAC1->DHR12R1 = sample(phase);
   BUSY_LOW();
 }
 /* USER CODE END 0 */
@@ -163,6 +215,7 @@ int main(void)
   /* USER CODE BEGIN 2 */
   busy_init();
   table_init();
+  cordic_init();
   dac_init();
   tim6_init();
   /* USER CODE END 2 */
@@ -171,6 +224,7 @@ int main(void)
   /* USER CODE BEGIN WHILE */
   while (1)
   {
+    loops++;
     /* USER CODE END WHILE */
 
     /* USER CODE BEGIN 3 */

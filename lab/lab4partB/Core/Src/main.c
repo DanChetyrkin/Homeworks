@@ -34,9 +34,13 @@
 
 /* Private define ------------------------------------------------------------*/
 /* USER CODE BEGIN PD */
-/* W = f * 2^32 / 100000 */
-#define WORD_X  25769804UL            /* 600 Hz */
-#define WORD_Y  17184164UL            /* 400.1 Hz */
+/* the names of the partners, at most 6 letters each */
+#define NAME             "RON DAN"        /* the text after a reset */
+#define MAX_POINTS       2000U
+#define TEXT_MAX         20U          /* characters of a typed text */
+#define ANGLE_STEP       0.01f        /* radians a new picture */
+#define USE_DOUBLE       0            /* 1: the rotation in double */
+#define DRAW_INTO_FRONT  0            /* 1: no swap, draw into the frame */
 /* USER CODE END PD */
 
 /* Private macro -------------------------------------------------------------*/
@@ -54,7 +58,18 @@ UART_HandleTypeDef hlpuart1;
 TIM_HandleTypeDef htim6;
 
 /* USER CODE BEGIN PV */
-static uint32_t phase_x, phase_y;         /* 2^32 = one period */
+static float point_x[MAX_POINTS], point_y[MAX_POINTS]; /* the text */
+static uint32_t display_list[2][MAX_POINTS];     /* two buffers */
+static volatile uint32_t front;                  /* the buffer being played */
+static volatile uint32_t point_count;            /* points of the front */
+static volatile uint32_t next_count;             /* points of the back */
+static volatile uint32_t picture_ready;          /* 1: the back is ready */
+static volatile uint32_t point_index;
+static volatile uint32_t frames;                 /* frames played */
+static uint32_t base_count;                      /* points of the text */
+static uint8_t rx[TEXT_MAX];                     /* reception buffer */
+static char typed[TEXT_MAX + 1U];                /* a complete text */
+static volatile uint32_t typed_length;           /* 0: no new text */
 /* USER CODE END PV */
 
 /* Private function prototypes -----------------------------------------------*/
@@ -70,39 +85,103 @@ static void MX_CORDIC_Init(void);
 
 /* Private user code ---------------------------------------------------------*/
 /* USER CODE BEGIN 0 */
-static void cordic_configure(void)               /* the sine, q1.31 */
+static void print(const char *text)              /* to the Serial Monitor */
 {
-  CORDIC_ConfigTypeDef config = {0};
-  config.Function  = CORDIC_FUNCTION_SINE;
-  config.Precision = CORDIC_PRECISION_6CYCLES;
-  config.Scale     = CORDIC_SCALE_0;
-  config.NbWrite   = CORDIC_NBWRITE_1;
-  config.NbRead    = CORDIC_NBREAD_1;
-  config.InSize    = CORDIC_INSIZE_32BITS;
-  config.OutSize   = CORDIC_OUTSIZE_32BITS;
-  if (HAL_CORDIC_Configure(&hcordic, &config) != HAL_OK) {
-    Error_Handler();
-  }
+  HAL_UART_Transmit(&hlpuart1, (const uint8_t *)text, (uint16_t)strlen(text), 100);
 }
 
-static uint32_t sine_to_code(int32_t sine)       /* q1.31 to a code */
+#if !USE_DOUBLE
+static uint32_t to_code(float position)          /* -1 to 1 to a code */
 {
-  return (uint32_t)(2048 + (sine >> 20));
+  float code = 2048.0f + 1900.0f * position;
+  if (code < 0.0f) {
+    code = 0.0f;
+  }
+  if (code > 4095.0f) {
+    code = 4095.0f;
+  }
+  return (uint32_t)code;
 }
+#endif
 
 void HAL_TIM_PeriodElapsedCallback(TIM_HandleTypeDef *htim)
 {
   if (htim == &htim6) {
-    phase_x += WORD_X;
-    phase_y += WORD_Y;
+    uint32_t i = point_index;
+    uint32_t word = display_list[front][i];
+    HAL_DACEx_DualSetValue(&hdac1, DAC_ALIGN_12B_R, word & 0xFFFU, word >> 16);
 
-    int32_t in[2] = {(int32_t)phase_x, (int32_t)phase_y};
-    int32_t out[2];
-    HAL_CORDIC_CalculateZO(&hcordic, in, out, 2, HAL_MAX_DELAY);
-
-    HAL_DACEx_DualSetValue(&hdac1, DAC_ALIGN_12B_R,
-                           sine_to_code(out[0]), sine_to_code(out[1]));
+    i++;
+    if (i >= point_count) {                      /* the end of a frame */
+      i = 0U;
+      frames++;
+      if (picture_ready != 0U) {                 /* swap the two lists */
+        front ^= 1U;
+        point_count = next_count;
+        picture_ready = 0U;                      /* the back is free again */
+      }
+    }
+    point_index = i;
   }
+}
+
+void HAL_UARTEx_RxEventCallback(UART_HandleTypeDef *huart,
+                                uint16_t size)   /* line idle */
+{
+  if (huart == &hlpuart1) {
+    /* typed is free, and the text does not start with a line ending */
+    if ((typed_length == 0U) && (rx[0] >= (uint8_t)' ')) {
+      memcpy(typed, rx, size);
+      typed[size] = '\0';
+      __DMB();                                   /* the text before its length */
+      typed_length = size;                       /* the main loop owns typed */
+    }
+    HAL_UARTEx_ReceiveToIdle_IT(&hlpuart1, rx, TEXT_MAX);
+  }
+}
+
+void HAL_UART_ErrorCallback(UART_HandleTypeDef *huart)   /* error */
+{
+  if (huart == &hlpuart1) {
+    HAL_UARTEx_ReceiveToIdle_IT(&hlpuart1, rx, TEXT_MAX);
+  }
+}
+
+#if USE_DOUBLE
+static uint32_t to_code_double(double position)  /* in double */
+{
+  double code = 2048.0 + 1900.0 * position;
+  if (code < 0.0) {
+    code = 0.0;
+  }
+  if (code > 4095.0) {
+    code = 4095.0;
+  }
+  return (uint32_t)code;
+}
+#endif
+
+static void rotate(uint32_t *list, float angle)  /* text into list */
+{
+#if USE_DOUBLE
+  double c = cos((double)angle);
+  double s = sin((double)angle);
+  for (uint32_t i = 0; i < base_count; i++) {
+    double x = (double)point_x[i];
+    double y = (double)point_y[i];
+    list[i] = to_code_double(c * x - s * y)
+            | (to_code_double(s * x + c * y) << 16);
+  }
+#else
+  float c = cosf(angle);
+  float s = sinf(angle);
+  for (uint32_t i = 0; i < base_count; i++) {
+    float x = point_x[i];
+    float y = point_y[i];
+    list[i] = to_code(c * x - s * y)
+            | (to_code(s * x + c * y) << 16);
+  }
+#endif
 }
 /* USER CODE END 0 */
 
@@ -140,16 +219,71 @@ int main(void)
   MX_TIM6_Init();
   MX_CORDIC_Init();
   /* USER CODE BEGIN 2 */
-  cordic_configure();
+  char line[64];
+  float angle = 0.0f;
+  uint32_t pictures = 0U;                        /* new pictures in this second */
+
+  base_count = font_render(NAME, point_x, point_y, MAX_POINTS);
+  rotate(display_list[0], 0.0f);
+  point_count = base_count;
+
+  snprintf(line, sizeof line, "points: %lu\r\n", (unsigned long)base_count);
+  print(line);
+
+  /* Reception: the UART at priority 1 never delays TIM6, at 0 */
+  HAL_NVIC_SetPriority(LPUART1_IRQn, 1, 0);
+  HAL_UARTEx_ReceiveToIdle_IT(&hlpuart1, rx, TEXT_MAX);
+
   HAL_DAC_Start(&hdac1, DAC_CHANNEL_1);
   HAL_DAC_Start(&hdac1, DAC_CHANNEL_2);
   HAL_TIM_Base_Start_IT(&htim6);
+
+  uint32_t last_tick = HAL_GetTick();
   /* USER CODE END 2 */
 
   /* Infinite loop */
   /* USER CODE BEGIN WHILE */
   while (1)
   {
+    /* A new text from the Serial Monitor */
+    if (typed_length != 0U) {
+      base_count = font_render(typed, point_x, point_y, MAX_POINTS);
+      __DMB();                                   /* finish with typed, then free it */
+      typed_length = 0U;
+    }
+
+    /* The next picture, when the back list is free */
+    if (picture_ready == 0U) {
+      angle += ANGLE_STEP;
+      if (angle >= 6.2831853f) {
+        angle -= 6.2831853f;
+      }
+#if DRAW_INTO_FRONT
+      rotate(display_list[front], angle);        /* the list that is played: tears */
+      point_count = base_count;
+#else
+      rotate(display_list[front ^ 1U], angle);
+      next_count = base_count;
+      __DMB();                                   /* the list before the flag */
+      picture_ready = 1U;
+#endif
+      pictures++;
+    }
+
+    /* Once a second: the frames and the new pictures */
+    if (HAL_GetTick() - last_tick >= 1000U) {
+      last_tick += 1000U;
+
+      __disable_irq();                           /* the critical section */
+      uint32_t n = frames;
+      frames = 0U;
+      __enable_irq();
+
+      snprintf(line, sizeof line, "frames/s: %lu  pictures/s: %lu\r\n",
+               (unsigned long)n, (unsigned long)pictures);
+      pictures = 0U;
+      print(line);
+    }
     /* USER CODE END WHILE */
 
     /* USER CODE BEGIN 3 */

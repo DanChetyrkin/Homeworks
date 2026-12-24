@@ -35,7 +35,7 @@
 /* Private define ------------------------------------------------------------*/
 /* USER CODE BEGIN PD */
 /* the names of the partners, at most 6 letters each */
-#define NAME             "RON"        /* the text after a reset */
+#define NAME             "RON DAN"        /* the text after a reset */
 #define MAX_POINTS       2000U
 #define TEXT_MAX         20U          /* characters of a typed text */
 #define ANGLE_STEP       0.01f        /* radians a new picture */

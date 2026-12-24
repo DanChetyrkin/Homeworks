@@ -1,7 +1,17 @@
 Archive member included to satisfy reference by file (symbol)
 
+C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-s_sin.o)
+                              CMakeFiles/lab4partA.dir/Core/Src/main.c.obj (sin)
 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_sin.o)
                               CMakeFiles/lab4partA.dir/Core/Src/main.c.obj (sinf)
+C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-k_cos.o)
+                              C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-s_sin.o) (__kernel_cos)
+C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-k_sin.o)
+                              C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-s_sin.o) (__kernel_sin)
+C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-e_rem_pio2.o)
+                              C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-s_sin.o) (__ieee754_rem_pio2)
+C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-s_fabs.o)
+                              C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-e_rem_pio2.o) (fabs)
 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_cos.o)
                               C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_sin.o) (__kernel_cosf)
 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_sin.o)
@@ -10,12 +20,28 @@ C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/b
                               C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_sin.o) (__ieee754_rem_pio2f)
 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_fabs.o)
                               C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_rem_pio2.o) (fabsf)
+C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-k_rem_pio2.o)
+                              C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-e_rem_pio2.o) (__kernel_rem_pio2)
 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_rem_pio2.o)
                               C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_rem_pio2.o) (__kernel_rem_pio2f)
+C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-s_scalbn.o)
+                              C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-k_rem_pio2.o) (scalbn)
 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_scalbn.o)
                               C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_rem_pio2.o) (scalbnf)
+C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-s_floor.o)
+                              C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-k_rem_pio2.o) (floor)
 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_floor.o)
                               C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_rem_pio2.o) (floorf)
+C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard\libgcc.a(_arm_muldf3.o)
+                              CMakeFiles/lab4partA.dir/Core/Src/main.c.obj (__aeabi_dmul)
+C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard\libgcc.a(_arm_addsubdf3.o)
+                              C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-s_sin.o) (__aeabi_dsub)
+C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard\libgcc.a(_arm_cmpdf2.o)
+                              C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-e_rem_pio2.o) (__aeabi_dcmpeq)
+C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard\libgcc.a(_arm_fixdfsi.o)
+                              C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-k_cos.o) (__aeabi_d2iz)
+C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard\libgcc.a(_arm_fixunsdfsi.o)
+                              CMakeFiles/lab4partA.dir/Core/Src/main.c.obj (__aeabi_d2uiz)
 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-exit.o)
                               C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o (exit)
 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-findfp.o)
@@ -1617,6 +1643,14 @@ Discarded input sections
  .text          0x00000000        0x0 CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
  .data          0x00000000        0x0 CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
  .bss           0x00000000        0x0 CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
+ .text.sample_table
+                0x00000000       0x24 CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
+ .text.sample_float
+                0x00000000       0x58 CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
+ .text.sample_float_one_double
+                0x00000000       0x68 CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
+ .text.sample_cordic
+                0x00000000       0x2c CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
  .debug_macro   0x00000000      0xad8 CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
  .debug_macro   0x00000000      0x14f CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
  .debug_macro   0x00000000       0x2e CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
@@ -1992,9 +2026,24 @@ Discarded input sections
  .text          0x00000000       0x14 CMakeFiles/lab4partA.dir/startup_stm32g491xx.s.obj
  .data          0x00000000        0x0 CMakeFiles/lab4partA.dir/startup_stm32g491xx.s.obj
  .bss           0x00000000        0x0 CMakeFiles/lab4partA.dir/startup_stm32g491xx.s.obj
+ .text          0x00000000        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-s_sin.o)
+ .data          0x00000000        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-s_sin.o)
+ .bss           0x00000000        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-s_sin.o)
  .text          0x00000000        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_sin.o)
  .data          0x00000000        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_sin.o)
  .bss           0x00000000        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_sin.o)
+ .text          0x00000000        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-k_cos.o)
+ .data          0x00000000        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-k_cos.o)
+ .bss           0x00000000        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-k_cos.o)
+ .text          0x00000000        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-k_sin.o)
+ .data          0x00000000        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-k_sin.o)
+ .bss           0x00000000        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-k_sin.o)
+ .text          0x00000000        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-e_rem_pio2.o)
+ .data          0x00000000        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-e_rem_pio2.o)
+ .bss           0x00000000        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-e_rem_pio2.o)
+ .text          0x00000000        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-s_fabs.o)
+ .data          0x00000000        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-s_fabs.o)
+ .bss           0x00000000        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-s_fabs.o)
  .text          0x00000000        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_cos.o)
  .data          0x00000000        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_cos.o)
  .bss           0x00000000        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_cos.o)
@@ -2007,15 +2056,34 @@ Discarded input sections
  .text          0x00000000        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_fabs.o)
  .data          0x00000000        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_fabs.o)
  .bss           0x00000000        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_fabs.o)
+ .text          0x00000000        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-k_rem_pio2.o)
+ .data          0x00000000        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-k_rem_pio2.o)
+ .bss           0x00000000        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-k_rem_pio2.o)
  .text          0x00000000        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_rem_pio2.o)
  .data          0x00000000        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_rem_pio2.o)
  .bss           0x00000000        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_rem_pio2.o)
+ .text          0x00000000        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-s_scalbn.o)
+ .data          0x00000000        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-s_scalbn.o)
+ .bss           0x00000000        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-s_scalbn.o)
  .text          0x00000000        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_scalbn.o)
  .data          0x00000000        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_scalbn.o)
  .bss           0x00000000        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_scalbn.o)
+ .text          0x00000000        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-s_floor.o)
+ .data          0x00000000        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-s_floor.o)
+ .bss           0x00000000        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-s_floor.o)
  .text          0x00000000        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_floor.o)
  .data          0x00000000        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_floor.o)
  .bss           0x00000000        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_floor.o)
+ .data          0x00000000        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard\libgcc.a(_arm_muldf3.o)
+ .bss           0x00000000        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard\libgcc.a(_arm_muldf3.o)
+ .data          0x00000000        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard\libgcc.a(_arm_addsubdf3.o)
+ .bss           0x00000000        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard\libgcc.a(_arm_addsubdf3.o)
+ .data          0x00000000        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard\libgcc.a(_arm_cmpdf2.o)
+ .bss           0x00000000        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard\libgcc.a(_arm_cmpdf2.o)
+ .data          0x00000000        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard\libgcc.a(_arm_fixdfsi.o)
+ .bss           0x00000000        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard\libgcc.a(_arm_fixdfsi.o)
+ .data          0x00000000        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard\libgcc.a(_arm_fixunsdfsi.o)
+ .bss           0x00000000        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard\libgcc.a(_arm_fixunsdfsi.o)
  .text          0x00000000        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-exit.o)
  .data          0x00000000        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-exit.o)
  .bss           0x00000000        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-exit.o)
@@ -2477,320 +2545,399 @@ LOAD C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+s
                 0x08000000                g_pfnVectors
                 0x080001d8                        . = ALIGN (0x4)
 
-.text           0x080001d8     0x22fc
+.text           0x080001d8     0x3e74
                 0x080001d8                        . = ALIGN (0x4)
  *(.text)
  .text          0x080001d8       0x40 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .text          0x08000218      0x254 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard\libgcc.a(_arm_muldf3.o)
+                0x08000218                __muldf3
+                0x08000218                __aeabi_dmul
+ .text          0x0800046c      0x378 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard\libgcc.a(_arm_addsubdf3.o)
+                0x0800046c                __aeabi_drsub
+                0x08000474                __aeabi_dsub
+                0x08000474                __subdf3
+                0x08000478                __aeabi_dadd
+                0x08000478                __adddf3
+                0x080006f0                __floatunsidf
+                0x080006f0                __aeabi_ui2d
+                0x08000710                __floatsidf
+                0x08000710                __aeabi_i2d
+                0x08000734                __aeabi_f2d
+                0x08000734                __extendsfdf2
+                0x08000778                __floatundidf
+                0x08000778                __aeabi_ul2d
+                0x08000788                __floatdidf
+                0x08000788                __aeabi_l2d
+ .text          0x080007e4      0x110 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard\libgcc.a(_arm_cmpdf2.o)
+                0x080007e4                __gtdf2
+                0x080007e4                __gedf2
+                0x080007ec                __ltdf2
+                0x080007ec                __ledf2
+                0x080007f4                __nedf2
+                0x080007f4                __eqdf2
+                0x080007f4                __cmpdf2
+                0x08000870                __aeabi_cdrcmple
+                0x08000880                __aeabi_cdcmpeq
+                0x08000880                __aeabi_cdcmple
+                0x08000890                __aeabi_dcmpeq
+                0x080008a4                __aeabi_dcmplt
+                0x080008b8                __aeabi_dcmple
+                0x080008cc                __aeabi_dcmpge
+                0x080008e0                __aeabi_dcmpgt
+ .text          0x080008f4       0x50 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard\libgcc.a(_arm_fixdfsi.o)
+                0x080008f4                __aeabi_d2iz
+                0x080008f4                __fixdfsi
+ .text          0x08000944       0x40 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard\libgcc.a(_arm_fixunsdfsi.o)
+                0x08000944                __aeabi_d2uiz
+                0x08000944                __fixunsdfsi
  *(.text*)
  .text.SystemInit
-                0x08000218       0x24 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32g4xx.c.obj
-                0x08000218                SystemInit
+                0x08000984       0x24 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32g4xx.c.obj
+                0x08000984                SystemInit
  .text.HAL_PWREx_ControlVoltageScaling
-                0x0800023c      0x148 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_pwr_ex.c.obj
-                0x0800023c                HAL_PWREx_ControlVoltageScaling
+                0x080009a8      0x148 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_pwr_ex.c.obj
+                0x080009a8                HAL_PWREx_ControlVoltageScaling
  .text.HAL_PWREx_DisableUCPDDeadBattery
-                0x08000384       0x20 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_pwr_ex.c.obj
-                0x08000384                HAL_PWREx_DisableUCPDDeadBattery
+                0x08000af0       0x20 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_pwr_ex.c.obj
+                0x08000af0                HAL_PWREx_DisableUCPDDeadBattery
  .text.HAL_Init
-                0x080003a4       0x30 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal.c.obj
-                0x080003a4                HAL_Init
+                0x08000b10       0x30 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal.c.obj
+                0x08000b10                HAL_Init
  .text.HAL_InitTick
-                0x080003d4       0x74 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal.c.obj
-                0x080003d4                HAL_InitTick
+                0x08000b40       0x74 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal.c.obj
+                0x08000b40                HAL_InitTick
  .text.HAL_IncTick
-                0x08000448       0x24 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal.c.obj
-                0x08000448                HAL_IncTick
+                0x08000bb4       0x24 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal.c.obj
+                0x08000bb4                HAL_IncTick
  .text.HAL_GetTick
-                0x0800046c       0x18 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal.c.obj
-                0x0800046c                HAL_GetTick
+                0x08000bd8       0x18 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal.c.obj
+                0x08000bd8                HAL_GetTick
  .text.HAL_RCC_OscConfig
-                0x08000484      0x624 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_rcc.c.obj
-                0x08000484                HAL_RCC_OscConfig
+                0x08000bf0      0x624 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_rcc.c.obj
+                0x08000bf0                HAL_RCC_OscConfig
  .text.HAL_RCC_ClockConfig
-                0x08000aa8      0x278 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_rcc.c.obj
-                0x08000aa8                HAL_RCC_ClockConfig
+                0x08001214      0x278 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_rcc.c.obj
+                0x08001214                HAL_RCC_ClockConfig
  .text.HAL_RCC_GetSysClockFreq
-                0x08000d20       0xc4 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_rcc.c.obj
-                0x08000d20                HAL_RCC_GetSysClockFreq
+                0x0800148c       0xc4 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_rcc.c.obj
+                0x0800148c                HAL_RCC_GetSysClockFreq
  .text.RCC_GetSysClockFreqFromPLLSource
-                0x08000de4       0x8c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_rcc.c.obj
+                0x08001550       0x8c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_rcc.c.obj
  .text.HAL_GPIO_Init
-                0x08000e70      0x318 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_gpio.c.obj
-                0x08000e70                HAL_GPIO_Init
+                0x080015dc      0x318 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_gpio.c.obj
+                0x080015dc                HAL_GPIO_Init
  .text.__NVIC_SetPriorityGrouping
-                0x08001188       0x48 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_cortex.c.obj
+                0x080018f4       0x48 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_cortex.c.obj
  .text.__NVIC_GetPriorityGrouping
-                0x080011d0       0x1c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_cortex.c.obj
+                0x0800193c       0x1c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_cortex.c.obj
  .text.__NVIC_SetPriority
-                0x080011ec       0x54 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_cortex.c.obj
+                0x08001958       0x54 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_cortex.c.obj
  .text.NVIC_EncodePriority
-                0x08001240       0x66 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_cortex.c.obj
- *fill*         0x080012a6        0x2 
+                0x080019ac       0x66 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_cortex.c.obj
+ *fill*         0x08001a12        0x2 
  .text.SysTick_Config
-                0x080012a8       0x44 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_cortex.c.obj
+                0x08001a14       0x44 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_cortex.c.obj
  .text.HAL_NVIC_SetPriorityGrouping
-                0x080012ec       0x16 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_cortex.c.obj
-                0x080012ec                HAL_NVIC_SetPriorityGrouping
+                0x08001a58       0x16 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_cortex.c.obj
+                0x08001a58                HAL_NVIC_SetPriorityGrouping
  .text.HAL_NVIC_SetPriority
-                0x08001302       0x34 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_cortex.c.obj
-                0x08001302                HAL_NVIC_SetPriority
+                0x08001a6e       0x34 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_cortex.c.obj
+                0x08001a6e                HAL_NVIC_SetPriority
  .text.HAL_SYSTICK_Config
-                0x08001336       0x18 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_cortex.c.obj
-                0x08001336                HAL_SYSTICK_Config
- *fill*         0x0800134e        0x2 
+                0x08001aa2       0x18 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_cortex.c.obj
+                0x08001aa2                HAL_SYSTICK_Config
+ *fill*         0x08001aba        0x2 
  .text.__NVIC_EnableIRQ
-                0x08001350       0x3c CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
+                0x08001abc       0x3c CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
  .text.busy_init
-                0x0800138c       0x38 CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
+                0x08001af8       0x38 CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
  .text.table_init
-                0x080013c4       0x84 CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
+                0x08001b30       0x84 CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
+ *fill*         0x08001bb4        0x4 
+ .text.sample_double
+                0x08001bb8       0x74 CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
+ .text.cordic_init
+                0x08001c2c       0x2c CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
+ .text.sample   0x08001c58       0x18 CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
  .text.dac_init
-                0x08001448       0x64 CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
+                0x08001c70       0x64 CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
  .text.tim6_init
-                0x080014ac       0x60 CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
+                0x08001cd4       0x60 CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
  .text.TIM6_DAC_IRQHandler
-                0x0800150c       0x70 CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
-                0x0800150c                TIM6_DAC_IRQHandler
- .text.main     0x0800157c       0x24 CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
-                0x0800157c                main
+                0x08001d34       0x4c CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
+                0x08001d34                TIM6_DAC_IRQHandler
+ .text.main     0x08001d80       0x34 CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
+                0x08001d80                main
  .text.SystemClock_Config
-                0x080015a0       0x96 CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
-                0x080015a0                SystemClock_Config
- *fill*         0x08001636        0x2 
+                0x08001db4       0x96 CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
+                0x08001db4                SystemClock_Config
+ *fill*         0x08001e4a        0x2 
  .text.MX_GPIO_Init
-                0x08001638       0xa4 CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
+                0x08001e4c       0xa4 CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
  .text.Error_Handler
-                0x080016dc        0xc CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
-                0x080016dc                Error_Handler
+                0x08001ef0        0xc CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
+                0x08001ef0                Error_Handler
  .text.NMI_Handler
-                0x080016e8        0x8 CMakeFiles/lab4partA.dir/Core/Src/stm32g4xx_it.c.obj
-                0x080016e8                NMI_Handler
+                0x08001efc        0x8 CMakeFiles/lab4partA.dir/Core/Src/stm32g4xx_it.c.obj
+                0x08001efc                NMI_Handler
  .text.HardFault_Handler
-                0x080016f0        0x8 CMakeFiles/lab4partA.dir/Core/Src/stm32g4xx_it.c.obj
-                0x080016f0                HardFault_Handler
+                0x08001f04        0x8 CMakeFiles/lab4partA.dir/Core/Src/stm32g4xx_it.c.obj
+                0x08001f04                HardFault_Handler
  .text.MemManage_Handler
-                0x080016f8        0x8 CMakeFiles/lab4partA.dir/Core/Src/stm32g4xx_it.c.obj
-                0x080016f8                MemManage_Handler
+                0x08001f0c        0x8 CMakeFiles/lab4partA.dir/Core/Src/stm32g4xx_it.c.obj
+                0x08001f0c                MemManage_Handler
  .text.BusFault_Handler
-                0x08001700        0x8 CMakeFiles/lab4partA.dir/Core/Src/stm32g4xx_it.c.obj
-                0x08001700                BusFault_Handler
+                0x08001f14        0x8 CMakeFiles/lab4partA.dir/Core/Src/stm32g4xx_it.c.obj
+                0x08001f14                BusFault_Handler
  .text.UsageFault_Handler
-                0x08001708        0x8 CMakeFiles/lab4partA.dir/Core/Src/stm32g4xx_it.c.obj
-                0x08001708                UsageFault_Handler
+                0x08001f1c        0x8 CMakeFiles/lab4partA.dir/Core/Src/stm32g4xx_it.c.obj
+                0x08001f1c                UsageFault_Handler
  .text.SVC_Handler
-                0x08001710        0xe CMakeFiles/lab4partA.dir/Core/Src/stm32g4xx_it.c.obj
-                0x08001710                SVC_Handler
+                0x08001f24        0xe CMakeFiles/lab4partA.dir/Core/Src/stm32g4xx_it.c.obj
+                0x08001f24                SVC_Handler
  .text.DebugMon_Handler
-                0x0800171e        0xe CMakeFiles/lab4partA.dir/Core/Src/stm32g4xx_it.c.obj
-                0x0800171e                DebugMon_Handler
+                0x08001f32        0xe CMakeFiles/lab4partA.dir/Core/Src/stm32g4xx_it.c.obj
+                0x08001f32                DebugMon_Handler
  .text.PendSV_Handler
-                0x0800172c        0xe CMakeFiles/lab4partA.dir/Core/Src/stm32g4xx_it.c.obj
-                0x0800172c                PendSV_Handler
+                0x08001f40        0xe CMakeFiles/lab4partA.dir/Core/Src/stm32g4xx_it.c.obj
+                0x08001f40                PendSV_Handler
  .text.SysTick_Handler
-                0x0800173a        0xc CMakeFiles/lab4partA.dir/Core/Src/stm32g4xx_it.c.obj
-                0x0800173a                SysTick_Handler
- *fill*         0x08001746        0x2 
+                0x08001f4e        0xc CMakeFiles/lab4partA.dir/Core/Src/stm32g4xx_it.c.obj
+                0x08001f4e                SysTick_Handler
+ *fill*         0x08001f5a        0x2 
  .text.HAL_MspInit
-                0x08001748       0x48 CMakeFiles/lab4partA.dir/Core/Src/stm32g4xx_hal_msp.c.obj
-                0x08001748                HAL_MspInit
+                0x08001f5c       0x48 CMakeFiles/lab4partA.dir/Core/Src/stm32g4xx_hal_msp.c.obj
+                0x08001f5c                HAL_MspInit
  .text.Reset_Handler
-                0x08001790       0x50 CMakeFiles/lab4partA.dir/startup_stm32g491xx.s.obj
-                0x08001790                Reset_Handler
+                0x08001fa4       0x50 CMakeFiles/lab4partA.dir/startup_stm32g491xx.s.obj
+                0x08001fa4                Reset_Handler
  .text.Default_Handler
-                0x080017e0        0x2 CMakeFiles/lab4partA.dir/startup_stm32g491xx.s.obj
-                0x080017e0                RTC_Alarm_IRQHandler
-                0x080017e0                EXTI2_IRQHandler
-                0x080017e0                TIM8_TRG_COM_IRQHandler
-                0x080017e0                TIM8_CC_IRQHandler
-                0x080017e0                TIM1_CC_IRQHandler
-                0x080017e0                USB_HP_IRQHandler
-                0x080017e0                CORDIC_IRQHandler
-                0x080017e0                DMA2_Channel8_IRQHandler
-                0x080017e0                EXTI3_IRQHandler
-                0x080017e0                I2C3_ER_IRQHandler
-                0x080017e0                EXTI0_IRQHandler
-                0x080017e0                I2C2_EV_IRQHandler
-                0x080017e0                FPU_IRQHandler
-                0x080017e0                FDCAN1_IT1_IRQHandler
-                0x080017e0                TIM1_UP_TIM16_IRQHandler
-                0x080017e0                ADC1_2_IRQHandler
-                0x080017e0                SPI1_IRQHandler
-                0x080017e0                TIM8_UP_IRQHandler
-                0x080017e0                DMA2_Channel2_IRQHandler
-                0x080017e0                DMA1_Channel4_IRQHandler
-                0x080017e0                TIM20_TRG_COM_IRQHandler
-                0x080017e0                USART3_IRQHandler
-                0x080017e0                DMA1_Channel7_IRQHandler
-                0x080017e0                UART5_IRQHandler
-                0x080017e0                ADC3_IRQHandler
-                0x080017e0                TIM4_IRQHandler
-                0x080017e0                DMA2_Channel1_IRQHandler
-                0x080017e0                QUADSPI_IRQHandler
-                0x080017e0                I2C1_EV_IRQHandler
-                0x080017e0                DMA1_Channel6_IRQHandler
-                0x080017e0                UART4_IRQHandler
-                0x080017e0                DMA2_Channel4_IRQHandler
-                0x080017e0                TIM3_IRQHandler
-                0x080017e0                RCC_IRQHandler
-                0x080017e0                TIM20_UP_IRQHandler
-                0x080017e0                DMA1_Channel1_IRQHandler
-                0x080017e0                Default_Handler
-                0x080017e0                DMA2_Channel7_IRQHandler
-                0x080017e0                RTC_TAMP_LSECSS_IRQHandler
-                0x080017e0                FMAC_IRQHandler
-                0x080017e0                EXTI15_10_IRQHandler
-                0x080017e0                DMA1_Channel8_IRQHandler
-                0x080017e0                TIM7_IRQHandler
-                0x080017e0                UCPD1_IRQHandler
-                0x080017e0                I2C3_EV_IRQHandler
-                0x080017e0                EXTI9_5_IRQHandler
-                0x080017e0                RTC_WKUP_IRQHandler
-                0x080017e0                PVD_PVM_IRQHandler
-                0x080017e0                SPI2_IRQHandler
-                0x080017e0                DMA2_Channel5_IRQHandler
-                0x080017e0                CRS_IRQHandler
-                0x080017e0                DMA1_Channel5_IRQHandler
-                0x080017e0                USB_LP_IRQHandler
-                0x080017e0                EXTI4_IRQHandler
-                0x080017e0                RNG_IRQHandler
-                0x080017e0                TIM1_TRG_COM_TIM17_IRQHandler
-                0x080017e0                FDCAN2_IT1_IRQHandler
-                0x080017e0                DMA1_Channel3_IRQHandler
-                0x080017e0                WWDG_IRQHandler
-                0x080017e0                FDCAN2_IT0_IRQHandler
-                0x080017e0                LPUART1_IRQHandler
-                0x080017e0                DMA2_Channel6_IRQHandler
-                0x080017e0                FDCAN1_IT0_IRQHandler
-                0x080017e0                TIM2_IRQHandler
-                0x080017e0                COMP1_2_3_IRQHandler
-                0x080017e0                EXTI1_IRQHandler
-                0x080017e0                USART2_IRQHandler
-                0x080017e0                TIM20_BRK_IRQHandler
-                0x080017e0                I2C2_ER_IRQHandler
-                0x080017e0                DMA1_Channel2_IRQHandler
-                0x080017e0                TIM8_BRK_IRQHandler
-                0x080017e0                FLASH_IRQHandler
-                0x080017e0                TIM20_CC_IRQHandler
-                0x080017e0                USART1_IRQHandler
-                0x080017e0                SPI3_IRQHandler
-                0x080017e0                I2C1_ER_IRQHandler
-                0x080017e0                LPTIM1_IRQHandler
-                0x080017e0                DMAMUX_OVR_IRQHandler
-                0x080017e0                USBWakeUp_IRQHandler
-                0x080017e0                SAI1_IRQHandler
-                0x080017e0                DMA2_Channel3_IRQHandler
-                0x080017e0                COMP4_IRQHandler
-                0x080017e0                TIM1_BRK_TIM15_IRQHandler
- *fill*         0x080017e2        0x2 
- .text.sinf     0x080017e4       0x74 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_sin.o)
-                0x080017e4                sinf
+                0x08001ff4        0x2 CMakeFiles/lab4partA.dir/startup_stm32g491xx.s.obj
+                0x08001ff4                RTC_Alarm_IRQHandler
+                0x08001ff4                EXTI2_IRQHandler
+                0x08001ff4                TIM8_TRG_COM_IRQHandler
+                0x08001ff4                TIM8_CC_IRQHandler
+                0x08001ff4                TIM1_CC_IRQHandler
+                0x08001ff4                USB_HP_IRQHandler
+                0x08001ff4                CORDIC_IRQHandler
+                0x08001ff4                DMA2_Channel8_IRQHandler
+                0x08001ff4                EXTI3_IRQHandler
+                0x08001ff4                I2C3_ER_IRQHandler
+                0x08001ff4                EXTI0_IRQHandler
+                0x08001ff4                I2C2_EV_IRQHandler
+                0x08001ff4                FPU_IRQHandler
+                0x08001ff4                FDCAN1_IT1_IRQHandler
+                0x08001ff4                TIM1_UP_TIM16_IRQHandler
+                0x08001ff4                ADC1_2_IRQHandler
+                0x08001ff4                SPI1_IRQHandler
+                0x08001ff4                TIM8_UP_IRQHandler
+                0x08001ff4                DMA2_Channel2_IRQHandler
+                0x08001ff4                DMA1_Channel4_IRQHandler
+                0x08001ff4                TIM20_TRG_COM_IRQHandler
+                0x08001ff4                USART3_IRQHandler
+                0x08001ff4                DMA1_Channel7_IRQHandler
+                0x08001ff4                UART5_IRQHandler
+                0x08001ff4                ADC3_IRQHandler
+                0x08001ff4                TIM4_IRQHandler
+                0x08001ff4                DMA2_Channel1_IRQHandler
+                0x08001ff4                QUADSPI_IRQHandler
+                0x08001ff4                I2C1_EV_IRQHandler
+                0x08001ff4                DMA1_Channel6_IRQHandler
+                0x08001ff4                UART4_IRQHandler
+                0x08001ff4                DMA2_Channel4_IRQHandler
+                0x08001ff4                TIM3_IRQHandler
+                0x08001ff4                RCC_IRQHandler
+                0x08001ff4                TIM20_UP_IRQHandler
+                0x08001ff4                DMA1_Channel1_IRQHandler
+                0x08001ff4                Default_Handler
+                0x08001ff4                DMA2_Channel7_IRQHandler
+                0x08001ff4                RTC_TAMP_LSECSS_IRQHandler
+                0x08001ff4                FMAC_IRQHandler
+                0x08001ff4                EXTI15_10_IRQHandler
+                0x08001ff4                DMA1_Channel8_IRQHandler
+                0x08001ff4                TIM7_IRQHandler
+                0x08001ff4                UCPD1_IRQHandler
+                0x08001ff4                I2C3_EV_IRQHandler
+                0x08001ff4                EXTI9_5_IRQHandler
+                0x08001ff4                RTC_WKUP_IRQHandler
+                0x08001ff4                PVD_PVM_IRQHandler
+                0x08001ff4                SPI2_IRQHandler
+                0x08001ff4                DMA2_Channel5_IRQHandler
+                0x08001ff4                CRS_IRQHandler
+                0x08001ff4                DMA1_Channel5_IRQHandler
+                0x08001ff4                USB_LP_IRQHandler
+                0x08001ff4                EXTI4_IRQHandler
+                0x08001ff4                RNG_IRQHandler
+                0x08001ff4                TIM1_TRG_COM_TIM17_IRQHandler
+                0x08001ff4                FDCAN2_IT1_IRQHandler
+                0x08001ff4                DMA1_Channel3_IRQHandler
+                0x08001ff4                WWDG_IRQHandler
+                0x08001ff4                FDCAN2_IT0_IRQHandler
+                0x08001ff4                LPUART1_IRQHandler
+                0x08001ff4                DMA2_Channel6_IRQHandler
+                0x08001ff4                FDCAN1_IT0_IRQHandler
+                0x08001ff4                TIM2_IRQHandler
+                0x08001ff4                COMP1_2_3_IRQHandler
+                0x08001ff4                EXTI1_IRQHandler
+                0x08001ff4                USART2_IRQHandler
+                0x08001ff4                TIM20_BRK_IRQHandler
+                0x08001ff4                I2C2_ER_IRQHandler
+                0x08001ff4                DMA1_Channel2_IRQHandler
+                0x08001ff4                TIM8_BRK_IRQHandler
+                0x08001ff4                FLASH_IRQHandler
+                0x08001ff4                TIM20_CC_IRQHandler
+                0x08001ff4                USART1_IRQHandler
+                0x08001ff4                SPI3_IRQHandler
+                0x08001ff4                I2C1_ER_IRQHandler
+                0x08001ff4                LPTIM1_IRQHandler
+                0x08001ff4                DMAMUX_OVR_IRQHandler
+                0x08001ff4                USBWakeUp_IRQHandler
+                0x08001ff4                SAI1_IRQHandler
+                0x08001ff4                DMA2_Channel3_IRQHandler
+                0x08001ff4                COMP4_IRQHandler
+                0x08001ff4                TIM1_BRK_TIM15_IRQHandler
+ *fill*         0x08001ff6        0x2 
+ .text.sin      0x08001ff8       0x88 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-s_sin.o)
+                0x08001ff8                sin
+ .text.sinf     0x08002080       0x74 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_sin.o)
+                0x08002080                sinf
+ *fill*         0x080020f4        0x4 
+ .text.__kernel_cos
+                0x080020f8      0x26c C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-k_cos.o)
+                0x080020f8                __kernel_cos
+ *fill*         0x08002364        0x4 
+ .text.__kernel_sin
+                0x08002368      0x184 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-k_sin.o)
+                0x08002368                __kernel_sin
+ *fill*         0x080024ec        0x4 
+ .text.__ieee754_rem_pio2
+                0x080024f0      0x424 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-e_rem_pio2.o)
+                0x080024f0                __ieee754_rem_pio2
+ .text.fabs     0x08002914       0x10 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-s_fabs.o)
+                0x08002914                fabs
  .text.__kernel_cosf
-                0x08001858      0x104 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_cos.o)
-                0x08001858                __kernel_cosf
+                0x08002924      0x104 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_cos.o)
+                0x08002924                __kernel_cosf
  .text.__kernel_sinf
-                0x0800195c       0x90 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_sin.o)
-                0x0800195c                __kernel_sinf
+                0x08002a28       0x90 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_sin.o)
+                0x08002a28                __kernel_sinf
  .text.__ieee754_rem_pio2f
-                0x080019ec      0x26c C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_rem_pio2.o)
-                0x080019ec                __ieee754_rem_pio2f
- .text.fabsf    0x08001c58       0x10 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_fabs.o)
-                0x08001c58                fabsf
+                0x08002ab8      0x26c C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_rem_pio2.o)
+                0x08002ab8                __ieee754_rem_pio2f
+ .text.fabsf    0x08002d24       0x10 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_fabs.o)
+                0x08002d24                fabsf
+ *fill*         0x08002d34        0x4 
+ .text.__kernel_rem_pio2
+                0x08002d38      0x888 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-k_rem_pio2.o)
+                0x08002d38                __kernel_rem_pio2
  .text.__kernel_rem_pio2f
-                0x08001c68      0x68c C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_rem_pio2.o)
-                0x08001c68                __kernel_rem_pio2f
- .text.scalbnf  0x080022f4       0xdc C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_scalbn.o)
-                0x080022f4                scalbnf
- .text.floorf   0x080023d0       0x94 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_floor.o)
-                0x080023d0                floorf
- .text.memset   0x08002464       0x10 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
-                0x08002464                memset
+                0x080035c0      0x68c C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_rem_pio2.o)
+                0x080035c0                __kernel_rem_pio2f
+ *fill*         0x08003c4c        0x4 
+ .text.scalbn   0x08003c50      0x114 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-s_scalbn.o)
+                0x08003c50                scalbn
+ .text.scalbnf  0x08003d64       0xdc C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_scalbn.o)
+                0x08003d64                scalbnf
+ .text.floor    0x08003e40      0x108 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-s_floor.o)
+                0x08003e40                floor
+ .text.floorf   0x08003f48       0x94 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_floor.o)
+                0x08003f48                floorf
+ .text.memset   0x08003fdc       0x10 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
+                0x08003fdc                memset
  .text.__libc_init_array
-                0x08002474       0x48 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
-                0x08002474                __libc_init_array
+                0x08003fec       0x48 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
+                0x08003fec                __libc_init_array
  *(.glue_7)
- .glue_7        0x080024bc        0x0 linker stubs
+ .glue_7        0x08004034        0x0 linker stubs
  *(.glue_7t)
- .glue_7t       0x080024bc        0x0 linker stubs
+ .glue_7t       0x08004034        0x0 linker stubs
  *(.eh_frame)
- .eh_frame      0x080024bc        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .eh_frame      0x08004034        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
  *(.init)
- .init          0x080024bc        0x4 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crti.o
-                0x080024bc                _init
- .init          0x080024c0        0x8 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtn.o
+ .init          0x08004034        0x4 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crti.o
+                0x08004034                _init
+ .init          0x08004038        0x8 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtn.o
  *(.fini)
- .fini          0x080024c8        0x4 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crti.o
-                0x080024c8                _fini
- .fini          0x080024cc        0x8 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtn.o
-                0x080024d4                        . = ALIGN (0x4)
-                0x080024d4                        _etext = .
+ .fini          0x08004040        0x4 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crti.o
+                0x08004040                _fini
+ .fini          0x08004044        0x8 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtn.o
+                0x0800404c                        . = ALIGN (0x4)
+                0x0800404c                        _etext = .
 
-.vfp11_veneer   0x080024d4        0x0
- .vfp11_veneer  0x080024d4        0x0 linker stubs
+.vfp11_veneer   0x0800404c        0x0
+ .vfp11_veneer  0x0800404c        0x0 linker stubs
 
-.v4_bx          0x080024d4        0x0
- .v4_bx         0x080024d4        0x0 linker stubs
+.v4_bx          0x0800404c        0x0
+ .v4_bx         0x0800404c        0x0 linker stubs
 
-.iplt           0x080024d4        0x0
- .iplt          0x080024d4        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+.iplt           0x0800404c        0x0
+ .iplt          0x0800404c        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
 
-.rodata         0x080024d4      0x3e0
-                0x080024d4                        . = ALIGN (0x4)
+.rodata         0x08004050      0x5b8
+                0x08004050                        . = ALIGN (0x4)
  *(.rodata)
  *(.rodata*)
  .rodata.AHBPrescTable
-                0x080024d4       0x10 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32g4xx.c.obj
-                0x080024d4                AHBPrescTable
+                0x08004050       0x10 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32g4xx.c.obj
+                0x08004050                AHBPrescTable
  .rodata.npio2_hw
-                0x080024e4       0x80 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_rem_pio2.o)
+                0x08004060       0x80 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-e_rem_pio2.o)
  .rodata.two_over_pi
-                0x08002564      0x318 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_rem_pio2.o)
- .rodata.PIo2   0x0800287c       0x2c C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_rem_pio2.o)
+                0x080040e0      0x108 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-e_rem_pio2.o)
+ .rodata.npio2_hw
+                0x080041e8       0x80 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_rem_pio2.o)
+ .rodata.two_over_pi
+                0x08004268      0x318 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_rem_pio2.o)
+ .rodata.PIo2   0x08004580       0x40 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-k_rem_pio2.o)
  .rodata.init_jk
-                0x080028a8        0xc C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_rem_pio2.o)
-                0x080028b4                        . = ALIGN (0x4)
+                0x080045c0       0x10 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-k_rem_pio2.o)
+ .rodata.PIo2   0x080045d0       0x2c C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_rem_pio2.o)
+ .rodata.init_jk
+                0x080045fc        0xc C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_rem_pio2.o)
+                0x08004608                        . = ALIGN (0x4)
 
-.ARM.extab      0x080028b4        0x0
-                0x080028b4                        . = ALIGN (0x4)
+.ARM.extab      0x08004608        0x0
+                0x08004608                        . = ALIGN (0x4)
  *(.ARM.extab* .gnu.linkonce.armextab.*)
-                0x080028b4                        . = ALIGN (0x4)
+                0x08004608                        . = ALIGN (0x4)
 
-.ARM            0x080028b4        0x0
-                0x080028b4                        . = ALIGN (0x4)
-                0x080028b4                        __exidx_start = .
+.ARM            0x08004608        0x0
+                0x08004608                        . = ALIGN (0x4)
+                0x08004608                        __exidx_start = .
  *(.ARM.exidx*)
-                0x080028b4                        __exidx_end = .
-                0x080028b4                        . = ALIGN (0x4)
+                0x08004608                        __exidx_end = .
+                0x08004608                        . = ALIGN (0x4)
 
-.preinit_array  0x080028b4        0x0
-                0x080028b4                        . = ALIGN (0x4)
-                0x080028b4                        PROVIDE (__preinit_array_start = .)
+.preinit_array  0x08004608        0x0
+                0x08004608                        . = ALIGN (0x4)
+                0x08004608                        PROVIDE (__preinit_array_start = .)
  *(.preinit_array*)
-                0x080028b4                        PROVIDE (__preinit_array_end = .)
-                0x080028b4                        . = ALIGN (0x4)
+                0x08004608                        PROVIDE (__preinit_array_end = .)
+                0x08004608                        . = ALIGN (0x4)
 
-.init_array     0x080028b4        0x4
-                0x080028b4                        . = ALIGN (0x4)
-                0x080028b4                        PROVIDE (__init_array_start = .)
+.init_array     0x08004608        0x4
+                0x08004608                        . = ALIGN (0x4)
+                0x08004608                        PROVIDE (__init_array_start = .)
  *(SORT_BY_NAME(.init_array.*))
  *(.init_array*)
- .init_array    0x080028b4        0x4 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
-                0x080028b8                        PROVIDE (__init_array_end = .)
-                0x080028b8                        . = ALIGN (0x4)
+ .init_array    0x08004608        0x4 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+                0x0800460c                        PROVIDE (__init_array_end = .)
+                0x0800460c                        . = ALIGN (0x4)
 
-.fini_array     0x080028b8        0x4
-                0x080028b8                        . = ALIGN (0x4)
+.fini_array     0x0800460c        0x4
+                0x0800460c                        . = ALIGN (0x4)
                 [!provide]                        PROVIDE (__fini_array_start = .)
  *(SORT_BY_NAME(.fini_array.*))
  *(.fini_array*)
- .fini_array    0x080028b8        0x4 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .fini_array    0x0800460c        0x4 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
                 [!provide]                        PROVIDE (__fini_array_end = .)
-                0x080028bc                        . = ALIGN (0x4)
-                0x080028bc                        _sidata = LOADADDR (.data)
+                0x08004610                        . = ALIGN (0x4)
+                0x08004610                        _sidata = LOADADDR (.data)
 
-.rel.dyn        0x080028bc        0x0
- .rel.iplt      0x080028bc        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+.rel.dyn        0x08004610        0x0
+ .rel.iplt      0x08004610        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
 
-.data           0x20000000        0xc load address 0x080028bc
+.data           0x20000000        0xc load address 0x08004610
                 0x20000000                        . = ALIGN (0x4)
                 0x20000000                        _sdata = .
  *(.data)
@@ -2808,10 +2955,10 @@ LOAD C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+s
  *(.RamFunc*)
                 0x2000000c                        . = ALIGN (0x4)
 
-.igot.plt       0x2000000c        0x0 load address 0x080028c8
+.igot.plt       0x2000000c        0x0 load address 0x0800461c
  .igot.plt      0x2000000c        0x0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
 
-.tdata          0x2000000c        0x0 load address 0x080028c8
+.tdata          0x2000000c        0x0 load address 0x0800461c
  *(.tdata .tdata.* .gnu.linkonce.td.*)
                 0x2000000c                        . = ALIGN (0x4)
                 0x2000000c                        _edata = .
@@ -2828,7 +2975,7 @@ LOAD C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+s
                 [!provide]                        PROVIDE (__data_source_end = __tdata_source_end)
                 [!provide]                        PROVIDE (__data_source_size = (__data_source_end - __data_source))
 
-.tbss           0x2000000c        0x0 load address 0x080028c8
+.tbss           0x2000000c        0x0 load address 0x0800461c
                 0x2000000c                        _sbss = .
                 0x2000000c                        __bss_start__ = _sbss
  *(.tbss .tbss.*)
@@ -2845,35 +2992,36 @@ LOAD C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+s
                 [!provide]                        PROVIDE (__arm32_tls_tcb_offset = MAX (0x8, __tls_align))
                 [!provide]                        PROVIDE (__arm64_tls_tcb_offset = MAX (0x10, __tls_align))
 
-.bss            0x2000000c       0xa4 load address 0x080028c8
+.bss            0x2000000c       0xa8 load address 0x0800461c
  *(.bss)
  .bss           0x2000000c       0x1c C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
  *(.bss*)
  .bss.uwTick    0x20000028        0x4 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal.c.obj
                 0x20000028                uwTick
- .bss.sample_index
-                0x2000002c        0x4 CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
+ .bss.phase     0x2000002c        0x4 CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
+ .bss.loops     0x20000030        0x4 CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
  .bss.sine_table
-                0x20000030       0x80 CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
+                0x20000034       0x80 CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
  *(COMMON)
-                0x200000b0                        . = ALIGN (0x4)
-                0x200000b0                        _ebss = .
-                0x200000b0                        __bss_end__ = _ebss
+                0x200000b4                        . = ALIGN (0x4)
+                0x200000b4                        _ebss = .
+                0x200000b4                        __bss_end__ = _ebss
                 [!provide]                        PROVIDE (__bss_end = .)
                 [!provide]                        PROVIDE (__non_tls_bss_start = ADDR (.bss))
                 [!provide]                        PROVIDE (__bss_start = __tbss_start)
                 [!provide]                        PROVIDE (__bss_size = (__bss_end - __bss_start))
 
 ._user_heap_stack
-                0x200000b0      0x600 load address 0x080028c8
-                0x200000b0                        . = ALIGN (0x8)
+                0x200000b4      0x604 load address 0x0800461c
+                0x200000b8                        . = ALIGN (0x8)
+ *fill*         0x200000b4        0x4 
                 [!provide]                        PROVIDE (end = .)
-                0x200000b0                        PROVIDE (_end = .)
-                0x200002b0                        . = (. + _Min_Heap_Size)
- *fill*         0x200000b0      0x200 
-                0x200006b0                        . = (. + _Min_Stack_Size)
- *fill*         0x200002b0      0x400 
-                0x200006b0                        . = ALIGN (0x8)
+                0x200000b8                        PROVIDE (_end = .)
+                0x200002b8                        . = (. + _Min_Heap_Size)
+ *fill*         0x200000b8      0x200 
+                0x200006b8                        . = (. + _Min_Stack_Size)
+ *fill*         0x200002b8      0x400 
+                0x200006b8                        . = ALIGN (0x8)
 
 /DISCARD/
  libc.a:*(*)
@@ -2909,27 +3057,53 @@ LOAD linker stubs
  .ARM.attributes
                 0x0000022a       0x21 CMakeFiles/lab4partA.dir/startup_stm32g491xx.s.obj
  .ARM.attributes
-                0x0000024b       0x34 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_sin.o)
+                0x0000024b       0x34 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-s_sin.o)
  .ARM.attributes
-                0x0000027f       0x34 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_cos.o)
+                0x0000027f       0x34 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_sin.o)
  .ARM.attributes
-                0x000002b3       0x34 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_sin.o)
+                0x000002b3       0x34 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-k_cos.o)
  .ARM.attributes
-                0x000002e7       0x34 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_rem_pio2.o)
+                0x000002e7       0x34 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-k_sin.o)
  .ARM.attributes
-                0x0000031b       0x34 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_fabs.o)
+                0x0000031b       0x34 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-e_rem_pio2.o)
  .ARM.attributes
-                0x0000034f       0x34 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_rem_pio2.o)
+                0x0000034f       0x34 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-s_fabs.o)
  .ARM.attributes
-                0x00000383       0x34 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_scalbn.o)
+                0x00000383       0x34 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_cos.o)
  .ARM.attributes
-                0x000003b7       0x34 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_floor.o)
+                0x000003b7       0x34 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_sin.o)
  .ARM.attributes
-                0x000003eb       0x34 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
+                0x000003eb       0x34 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_rem_pio2.o)
  .ARM.attributes
-                0x0000041f       0x34 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
+                0x0000041f       0x34 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_fabs.o)
  .ARM.attributes
-                0x00000453       0x22 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtn.o
+                0x00000453       0x34 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-k_rem_pio2.o)
+ .ARM.attributes
+                0x00000487       0x34 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_rem_pio2.o)
+ .ARM.attributes
+                0x000004bb       0x34 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-s_scalbn.o)
+ .ARM.attributes
+                0x000004ef       0x34 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_scalbn.o)
+ .ARM.attributes
+                0x00000523       0x34 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-s_floor.o)
+ .ARM.attributes
+                0x00000557       0x34 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_floor.o)
+ .ARM.attributes
+                0x0000058b       0x22 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard\libgcc.a(_arm_muldf3.o)
+ .ARM.attributes
+                0x000005ad       0x22 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard\libgcc.a(_arm_addsubdf3.o)
+ .ARM.attributes
+                0x000005cf       0x22 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard\libgcc.a(_arm_cmpdf2.o)
+ .ARM.attributes
+                0x000005f1       0x22 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard\libgcc.a(_arm_fixdfsi.o)
+ .ARM.attributes
+                0x00000613       0x22 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard\libgcc.a(_arm_fixunsdfsi.o)
+ .ARM.attributes
+                0x00000635       0x34 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
+ .ARM.attributes
+                0x00000669       0x34 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
+ .ARM.attributes
+                0x0000069d       0x22 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtn.o
 
 .comment        0x00000000       0x43
  .comment       0x00000000       0x43 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32g4xx.c.obj
@@ -2945,35 +3119,35 @@ LOAD linker stubs
  .comment       0x00000043       0x44 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
  .comment       0x00000043       0x44 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
 
-.debug_info     0x00000000     0x4f5f
+.debug_info     0x00000000     0x50e4
  .debug_info    0x00000000      0x58e cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32g4xx.c.obj
  .debug_info    0x0000058e      0x944 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_pwr_ex.c.obj
  .debug_info    0x00000ed2      0xb29 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal.c.obj
  .debug_info    0x000019fb      0xb9b cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_rcc.c.obj
  .debug_info    0x00002596      0x772 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_gpio.c.obj
  .debug_info    0x00002d08      0xd8d cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_cortex.c.obj
- .debug_info    0x00003a95      0xec2 CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
- .debug_info    0x00004957      0x113 CMakeFiles/lab4partA.dir/Core/Src/stm32g4xx_it.c.obj
- .debug_info    0x00004a6a      0x2da CMakeFiles/lab4partA.dir/Core/Src/stm32g4xx_hal_msp.c.obj
- .debug_info    0x00004d44       0x30 CMakeFiles/lab4partA.dir/startup_stm32g491xx.s.obj
- .debug_info    0x00004d74       0xe0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
- .debug_info    0x00004e54      0x10b C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
+ .debug_info    0x00003a95     0x1047 CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
+ .debug_info    0x00004adc      0x113 CMakeFiles/lab4partA.dir/Core/Src/stm32g4xx_it.c.obj
+ .debug_info    0x00004bef      0x2da CMakeFiles/lab4partA.dir/Core/Src/stm32g4xx_hal_msp.c.obj
+ .debug_info    0x00004ec9       0x30 CMakeFiles/lab4partA.dir/startup_stm32g491xx.s.obj
+ .debug_info    0x00004ef9       0xe0 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
+ .debug_info    0x00004fd9      0x10b C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
 
-.debug_abbrev   0x00000000     0x1306
+.debug_abbrev   0x00000000     0x138f
  .debug_abbrev  0x00000000      0x11a cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32g4xx.c.obj
  .debug_abbrev  0x0000011a      0x22c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_pwr_ex.c.obj
  .debug_abbrev  0x00000346      0x271 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal.c.obj
  .debug_abbrev  0x000005b7      0x2c9 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_rcc.c.obj
  .debug_abbrev  0x00000880      0x1d2 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_gpio.c.obj
  .debug_abbrev  0x00000a52      0x31c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_cortex.c.obj
- .debug_abbrev  0x00000d6e      0x2c1 CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
- .debug_abbrev  0x0000102f       0x73 CMakeFiles/lab4partA.dir/Core/Src/stm32g4xx_it.c.obj
- .debug_abbrev  0x000010a2       0xd9 CMakeFiles/lab4partA.dir/Core/Src/stm32g4xx_hal_msp.c.obj
- .debug_abbrev  0x0000117b       0x24 CMakeFiles/lab4partA.dir/startup_stm32g491xx.s.obj
- .debug_abbrev  0x0000119f       0x9e C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
- .debug_abbrev  0x0000123d       0xc9 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
+ .debug_abbrev  0x00000d6e      0x34a CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
+ .debug_abbrev  0x000010b8       0x73 CMakeFiles/lab4partA.dir/Core/Src/stm32g4xx_it.c.obj
+ .debug_abbrev  0x0000112b       0xd9 CMakeFiles/lab4partA.dir/Core/Src/stm32g4xx_hal_msp.c.obj
+ .debug_abbrev  0x00001204       0x24 CMakeFiles/lab4partA.dir/startup_stm32g491xx.s.obj
+ .debug_abbrev  0x00001228       0x9e C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
+ .debug_abbrev  0x000012c6       0xc9 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
 
-.debug_aranges  0x00000000      0x618
+.debug_aranges  0x00000000      0x650
  .debug_aranges
                 0x00000000       0x28 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32g4xx.c.obj
  .debug_aranges
@@ -2987,20 +3161,20 @@ LOAD linker stubs
  .debug_aranges
                 0x000003a0      0x128 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_cortex.c.obj
  .debug_aranges
-                0x000004c8       0x68 CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
+                0x000004c8       0xa0 CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
  .debug_aranges
-                0x00000530       0x60 CMakeFiles/lab4partA.dir/Core/Src/stm32g4xx_it.c.obj
+                0x00000568       0x60 CMakeFiles/lab4partA.dir/Core/Src/stm32g4xx_it.c.obj
  .debug_aranges
-                0x00000590       0x20 CMakeFiles/lab4partA.dir/Core/Src/stm32g4xx_hal_msp.c.obj
+                0x000005c8       0x20 CMakeFiles/lab4partA.dir/Core/Src/stm32g4xx_hal_msp.c.obj
  .debug_aranges
-                0x000005b0       0x28 CMakeFiles/lab4partA.dir/startup_stm32g491xx.s.obj
+                0x000005e8       0x28 CMakeFiles/lab4partA.dir/startup_stm32g491xx.s.obj
  .debug_aranges
-                0x000005d8       0x20 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
+                0x00000610       0x20 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
  .debug_aranges
-                0x000005f8       0x20 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
+                0x00000630       0x20 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
 
 .debug_rnglists
-                0x00000000      0x46a
+                0x00000000      0x494
  .debug_rnglists
                 0x00000000       0x1a cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32g4xx.c.obj
  .debug_rnglists
@@ -3014,19 +3188,19 @@ LOAD linker stubs
  .debug_rnglists
                 0x000002af       0xda cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_cortex.c.obj
  .debug_rnglists
-                0x00000389       0x4c CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
+                0x00000389       0x76 CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
  .debug_rnglists
-                0x000003d5       0x43 CMakeFiles/lab4partA.dir/Core/Src/stm32g4xx_it.c.obj
+                0x000003ff       0x43 CMakeFiles/lab4partA.dir/Core/Src/stm32g4xx_it.c.obj
  .debug_rnglists
-                0x00000418       0x13 CMakeFiles/lab4partA.dir/Core/Src/stm32g4xx_hal_msp.c.obj
+                0x00000442       0x13 CMakeFiles/lab4partA.dir/Core/Src/stm32g4xx_hal_msp.c.obj
  .debug_rnglists
-                0x0000042b       0x19 CMakeFiles/lab4partA.dir/startup_stm32g491xx.s.obj
+                0x00000455       0x19 CMakeFiles/lab4partA.dir/startup_stm32g491xx.s.obj
  .debug_rnglists
-                0x00000444       0x13 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
+                0x0000046e       0x13 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
  .debug_rnglists
-                0x00000457       0x13 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
+                0x00000481       0x13 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
 
-.debug_macro    0x00000000    0x1cac2
+.debug_macro    0x00000000    0x1cada
  .debug_macro   0x00000000      0x1a6 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32g4xx.c.obj
  .debug_macro   0x000001a6      0xad8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32g4xx.c.obj
  .debug_macro   0x00000c7e       0x2e cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32g4xx.c.obj
@@ -3067,72 +3241,85 @@ LOAD linker stubs
  .debug_macro   0x0001b64d      0x1e8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_rcc.c.obj
  .debug_macro   0x0001b835      0x1ad cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_gpio.c.obj
  .debug_macro   0x0001b9e2      0x1a6 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_cortex.c.obj
- .debug_macro   0x0001bb88      0x26f CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
- .debug_macro   0x0001bdf7       0x70 CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
- .debug_macro   0x0001be67       0x74 CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
- .debug_macro   0x0001bedb       0x2a CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
- .debug_macro   0x0001bf05       0x3c CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
- .debug_macro   0x0001bf41       0x34 CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
- .debug_macro   0x0001bf75      0x364 CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
- .debug_macro   0x0001c2d9       0x16 CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
- .debug_macro   0x0001c2ef       0x4a CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
- .debug_macro   0x0001c339       0x34 CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
- .debug_macro   0x0001c36d       0x10 CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
- .debug_macro   0x0001c37d       0x58 CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
- .debug_macro   0x0001c3d5      0x1de CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
- .debug_macro   0x0001c5b3      0x19b CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
- .debug_macro   0x0001c74e      0x1bf CMakeFiles/lab4partA.dir/Core/Src/stm32g4xx_it.c.obj
- .debug_macro   0x0001c90d      0x1b5 CMakeFiles/lab4partA.dir/Core/Src/stm32g4xx_hal_msp.c.obj
+ .debug_macro   0x0001bb88      0x287 CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
+ .debug_macro   0x0001be0f       0x70 CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
+ .debug_macro   0x0001be7f       0x74 CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
+ .debug_macro   0x0001bef3       0x2a CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
+ .debug_macro   0x0001bf1d       0x3c CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
+ .debug_macro   0x0001bf59       0x34 CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
+ .debug_macro   0x0001bf8d      0x364 CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
+ .debug_macro   0x0001c2f1       0x16 CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
+ .debug_macro   0x0001c307       0x4a CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
+ .debug_macro   0x0001c351       0x34 CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
+ .debug_macro   0x0001c385       0x10 CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
+ .debug_macro   0x0001c395       0x58 CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
+ .debug_macro   0x0001c3ed      0x1de CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
+ .debug_macro   0x0001c5cb      0x19b CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
+ .debug_macro   0x0001c766      0x1bf CMakeFiles/lab4partA.dir/Core/Src/stm32g4xx_it.c.obj
+ .debug_macro   0x0001c925      0x1b5 CMakeFiles/lab4partA.dir/Core/Src/stm32g4xx_hal_msp.c.obj
 
-.debug_line     0x00000000     0x6829
+.debug_line     0x00000000     0x693a
  .debug_line    0x00000000      0x810 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32g4xx.c.obj
  .debug_line    0x00000810      0xd3b cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_pwr_ex.c.obj
  .debug_line    0x0000154b      0xbdf cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal.c.obj
  .debug_line    0x0000212a     0x105f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_rcc.c.obj
  .debug_line    0x00003189      0xbc8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_gpio.c.obj
  .debug_line    0x00003d51      0xd41 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_cortex.c.obj
- .debug_line    0x00004a92      0xa40 CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
- .debug_line    0x000054d2      0x852 CMakeFiles/lab4partA.dir/Core/Src/stm32g4xx_it.c.obj
- .debug_line    0x00005d24      0x7a4 CMakeFiles/lab4partA.dir/Core/Src/stm32g4xx_hal_msp.c.obj
- .debug_line    0x000064c8       0x7b CMakeFiles/lab4partA.dir/startup_stm32g491xx.s.obj
- .debug_line    0x00006543      0x17e C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
- .debug_line    0x000066c1      0x168 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
+ .debug_line    0x00004a92      0xb51 CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
+ .debug_line    0x000055e3      0x852 CMakeFiles/lab4partA.dir/Core/Src/stm32g4xx_it.c.obj
+ .debug_line    0x00005e35      0x7a4 CMakeFiles/lab4partA.dir/Core/Src/stm32g4xx_hal_msp.c.obj
+ .debug_line    0x000065d9       0x7b CMakeFiles/lab4partA.dir/startup_stm32g491xx.s.obj
+ .debug_line    0x00006654      0x17e C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
+ .debug_line    0x000067d2      0x168 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
 
-.debug_str      0x00000000    0xb63de
- .debug_str     0x00000000    0xb63de cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32g4xx.c.obj
+.debug_str      0x00000000    0xb64c7
+ .debug_str     0x00000000    0xb64c7 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32g4xx.c.obj
                               0xb0edb (size before relaxing)
- .debug_str     0x000b63de    0xb13c9 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_pwr_ex.c.obj
- .debug_str     0x000b63de    0xb1ae6 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal.c.obj
- .debug_str     0x000b63de    0xb15d4 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_rcc.c.obj
- .debug_str     0x000b63de    0xb1066 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_gpio.c.obj
- .debug_str     0x000b63de    0xb17a2 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_cortex.c.obj
- .debug_str     0x000b63de    0xb4cb5 CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
- .debug_str     0x000b63de    0xb0f32 CMakeFiles/lab4partA.dir/Core/Src/stm32g4xx_it.c.obj
- .debug_str     0x000b63de    0xb1023 CMakeFiles/lab4partA.dir/Core/Src/stm32g4xx_hal_msp.c.obj
- .debug_str     0x000b63de       0xae CMakeFiles/lab4partA.dir/startup_stm32g491xx.s.obj
- .debug_str     0x000b63de      0x211 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
- .debug_str     0x000b63de      0x272 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
+ .debug_str     0x000b64c7    0xb13c9 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_pwr_ex.c.obj
+ .debug_str     0x000b64c7    0xb1ae6 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal.c.obj
+ .debug_str     0x000b64c7    0xb15d4 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_rcc.c.obj
+ .debug_str     0x000b64c7    0xb1066 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_gpio.c.obj
+ .debug_str     0x000b64c7    0xb17a2 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_cortex.c.obj
+ .debug_str     0x000b64c7    0xb4da4 CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
+ .debug_str     0x000b64c7    0xb0f32 CMakeFiles/lab4partA.dir/Core/Src/stm32g4xx_it.c.obj
+ .debug_str     0x000b64c7    0xb1023 CMakeFiles/lab4partA.dir/Core/Src/stm32g4xx_hal_msp.c.obj
+ .debug_str     0x000b64c7       0xae CMakeFiles/lab4partA.dir/startup_stm32g491xx.s.obj
+ .debug_str     0x000b64c7      0x211 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
+ .debug_str     0x000b64c7      0x272 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
 
-.debug_frame    0x00000000     0x1550
+.debug_frame    0x00000000     0x1a18
  .debug_frame   0x00000000       0x50 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32g4xx.c.obj
  .debug_frame   0x00000050      0x46c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_pwr_ex.c.obj
  .debug_frame   0x000004bc      0x480 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal.c.obj
  .debug_frame   0x0000093c      0x218 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_rcc.c.obj
  .debug_frame   0x00000b54      0x130 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_gpio.c.obj
  .debug_frame   0x00000c84      0x49c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_cortex.c.obj
- .debug_frame   0x00001120      0x14c CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
- .debug_frame   0x0000126c       0xf8 CMakeFiles/lab4partA.dir/Core/Src/stm32g4xx_it.c.obj
- .debug_frame   0x00001364       0x34 CMakeFiles/lab4partA.dir/Core/Src/stm32g4xx_hal_msp.c.obj
- .debug_frame   0x00001398       0x34 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_sin.o)
- .debug_frame   0x000013cc       0x20 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_cos.o)
- .debug_frame   0x000013ec       0x20 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_sin.o)
- .debug_frame   0x0000140c       0x3c C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_rem_pio2.o)
- .debug_frame   0x00001448       0x20 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_fabs.o)
- .debug_frame   0x00001468       0x5c C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_rem_pio2.o)
- .debug_frame   0x000014c4       0x20 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_scalbn.o)
- .debug_frame   0x000014e4       0x20 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_floor.o)
- .debug_frame   0x00001504       0x20 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
- .debug_frame   0x00001524       0x2c C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
+ .debug_frame   0x00001120      0x23c CMakeFiles/lab4partA.dir/Core/Src/main.c.obj
+ .debug_frame   0x0000135c       0xf8 CMakeFiles/lab4partA.dir/Core/Src/stm32g4xx_it.c.obj
+ .debug_frame   0x00001454       0x34 CMakeFiles/lab4partA.dir/Core/Src/stm32g4xx_hal_msp.c.obj
+ .debug_frame   0x00001488       0x40 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-s_sin.o)
+ .debug_frame   0x000014c8       0x34 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_sin.o)
+ .debug_frame   0x000014fc       0x4c C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-k_cos.o)
+ .debug_frame   0x00001548       0x48 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-k_sin.o)
+ .debug_frame   0x00001590       0x48 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-e_rem_pio2.o)
+ .debug_frame   0x000015d8       0x20 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-s_fabs.o)
+ .debug_frame   0x000015f8       0x20 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_cos.o)
+ .debug_frame   0x00001618       0x20 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_sin.o)
+ .debug_frame   0x00001638       0x3c C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_rem_pio2.o)
+ .debug_frame   0x00001674       0x20 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_fabs.o)
+ .debug_frame   0x00001694       0x58 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-k_rem_pio2.o)
+ .debug_frame   0x000016ec       0x5c C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_rem_pio2.o)
+ .debug_frame   0x00001748       0x2c C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-s_scalbn.o)
+ .debug_frame   0x00001774       0x20 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_scalbn.o)
+ .debug_frame   0x00001794       0x30 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-s_floor.o)
+ .debug_frame   0x000017c4       0x20 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_floor.o)
+ .debug_frame   0x000017e4       0x30 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard\libgcc.a(_arm_muldf3.o)
+ .debug_frame   0x00001814       0xac C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard\libgcc.a(_arm_addsubdf3.o)
+ .debug_frame   0x000018c0       0xc4 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard\libgcc.a(_arm_cmpdf2.o)
+ .debug_frame   0x00001984       0x24 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard\libgcc.a(_arm_fixdfsi.o)
+ .debug_frame   0x000019a8       0x24 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard\libgcc.a(_arm_fixunsdfsi.o)
+ .debug_frame   0x000019cc       0x20 C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
+ .debug_frame   0x000019ec       0x2c C:/Users/danch/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
 
 .debug_line_str
                 0x00000000       0x92
